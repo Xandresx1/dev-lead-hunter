@@ -1,5 +1,56 @@
 {
 "seen": [
+"freelancer:40840091",
+"freelancer:40840092",
+"freelancer:40840200",
+"freelancer:40840314",
+"freelancer:40840315",
+"freelancer:40840321",
+"freelancer:40840345",
+"freelancer:40840344",
+"freelancer:40840351",
+"freelancer:40840339",
+"freelancer:40840365",
+"freelancer:40840381",
+"freelancer:40840387",
+"freelancer:40840389",
+"freelancer:40840420",
+"freelancer:40840440",
+"freelancer:40840437",
+"freelancer:40840442",
+"freelancer:40840448",
+"freelancer:40840450",
+"freelancer:40840451",
+"freelancer:40840452",
+"freelancer:40840460",
+"freelancer:40840457",
+"freelancer:40840242",
+"freelancer:40840461",
+"freelancer:40840463",
+"freelancer:40840456",
+"freelancer:40840465",
+"freelancer:40840469",
+"freelancer:40840468",
+"freelancer:37938336",
+"facebook:1883191412708004",
+"facebook:1883190899374722",
+"facebook:2948009442233660",
+"facebook:1699407871926582",
+"facebook:1699405295260173",
+"facebook:1883183012708844",
+"facebook:1699401105260592",
+"facebook:1802227507496654",
+"facebook:1699392031928166",
+"facebook:1802214970831241",
+"facebook:1802177917501613",
+"facebook:1802169194169152",
+"facebook:4268536309943822",
+"facebook:1694710848903001",
+"facebook:2947857075582230",
+"facebook:1694695712237848",
+"facebook:2947848642249740",
+"facebook:4268352263295560",
+"facebook:2947690912265513",
 "freelancer:40839498",
 "freelancer:40839560",
 "freelancer:40839631",
@@ -6320,11 +6371,11 @@
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
-"twitter": 1795808890,
-"freelancer": 1795863260,
-"reddit": 1795863260,
-"fbgroups": 1795863180,
-"fbsearch": 1795833079
+"twitter": 1795891420,
+"freelancer": 1795891557,
+"reddit": 1795891557,
+"fbgroups": 1795891400,
+"fbsearch": 1795891411
 },
 "counters": {
 "gemini:2026-10-25": 260.0,
@@ -6335,7 +6386,7 @@
 "gemini:2026-10-29": 123.0,
 "gemini:2026-10-30": 146.0,
 "gemini:2026-10-31": 114.0,
-"brightdata:records:2026-11": 1413.0,
+"brightdata:records:2026-11": 1434.0,
 "gemini:2026-11-01": 135.0,
 "gemini:2026-11-02": 105.0,
 "gemini:2026-11-03": 134.0,
@@ -6363,13 +6414,13 @@
 "gemini:2026-11-25": 52.0,
 "gemini:2026-11-26": 120.0,
 "gemini:2026-11-27": 127.0,
-"gemini:2026-11-28": 50.0
+"gemini:2026-11-28": 81.0
 },
 "leads": [],
 "stats": {
 "leads_total": 6,
-"seen_total": 6316,
-"pending_proposals": 2
+"seen_total": 6367,
+"pending_proposals": 3
 },
 "pending_proposals": [
 {
@@ -6401,7 +6452,7 @@
 "location": null
 },
 "created": 1795777256,
-"attempts": 2
+"attempts": 3
 },
 {
 "id": "freelancer:40839168",
@@ -6432,6 +6483,37 @@
 "location": "México"
 },
 "created": 1795808929,
+"attempts": 0
+},
+{
+"id": "freelancer:40840242",
+"payload": {
+"id": "freelancer:40840242",
+"source": "freelancer",
+"title": "Bot WhatsApp para Pedidos",
+"text": "Necesito automatizar la bandeja de entrada de mi WhatsApp Business. Quiero un asistente virtual que se encargue de tomar pedidos o reservas de forma completamente automática.\n\nFlujo esencial:\n1. El bot saluda y guía al cliente.\n2. Solicita únicamente el producto o servicio elegido y la cantidad.\n3. Confirma la información con el cliente y cierra el pedido o la reserva.\n4. Me envía inmediatamente el detalle confirmado en un mensaje dentro de WhatsApp (no por hojas de cálculo ni por sistemas externos).\n\nRequisitos adicionales:\n• Debe operar en español y mantenerse activo 24/7.  \n• Que sea fácil para mí pausar, actualizar el menú de productos/servicios o cambiar respuestas frecuentes sin programar desde cero.  \n• Mensajes limpios, sin faltas de ortografía y con tono cordial.  \n• Incluir instrucciones claras de instalación y uso, así como una breve sesión de prueba para verificar que el flujo completo funciona.  \n\nAcepto soluciones basadas en la API oficial de WhatsApp, Twilio, Wati u otra plataforma confiable, siempre que cumpla con las políticas de Meta y no requiera hardware especial. If you’ve implementado proyectos similares de toma de pedidos, muéstrame ejemplos para acelerar la decisión.\nPresupuesto: 250.0-750.0 USD\nSkills: PHP, C Programming, C# Programming, Software Architecture, Automation, Chatbot",
+"url": "https://www.freelancer.com/projects/chatbot/Bot-WhatsApp-para-Pedidos",
+"author": "",
+"extra": {
+"bids": 74,
+"bid_avg": 345.6081081081081,
+"budget": "Presupuesto: 250.0-750.0 USD",
+"budget_min": 250.0,
+"budget_max": 750.0,
+"currency": "USD",
+"price_type": "fixed",
+"hourly_commitment": null,
+"escrow": false,
+"country": null,
+"lang": "es"
+},
+"language": "es",
+"score": 95,
+"summary": "Dueño de negocio necesita automatizar su WhatsApp Business con un bot de pedidos y reservas 24/7.",
+"opener": "Hola, vi tu requerimiento para el bot de WhatsApp Business. He implementado chatbots similares para toma de pedidos y puedo ayudarte con una solución estable y fácil de actualizar.",
+"location": null
+},
+"created": 1795891454,
 "attempts": 0
 }
 ],

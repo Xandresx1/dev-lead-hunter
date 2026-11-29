@@ -1,5 +1,52 @@
 {
 "seen": [
+"freelancer:40835783",
+"freelancer:40841723",
+"freelancer:40841747",
+"freelancer:40841781",
+"freelancer:40841788",
+"freelancer:40841789",
+"freelancer:40841799",
+"freelancer:40841835",
+"freelancer:40841837",
+"freelancer:40841842",
+"freelancer:40841856",
+"freelancer:40841850",
+"freelancer:40841865",
+"freelancer:40841867",
+"freelancer:40841859",
+"freelancer:40841872",
+"freelancer:40841882",
+"freelancer:40841895",
+"freelancer:40841933",
+"freelancer:40841944",
+"freelancer:40841958",
+"freelancer:40841948",
+"freelancer:40841990",
+"freelancer:40841979",
+"freelancer:40841997",
+"freelancer:40842003",
+"freelancer:40841999",
+"freelancer:40842015",
+"freelancer:40842023",
+"freelancer:40842024",
+"freelancer:40842026",
+"freelancer:40842028",
+"freelancer:40842031",
+"freelancer:40842038",
+"facebook:1700641075136595",
+"facebook:1884394889254323",
+"facebook:1700639695136733",
+"facebook:1884392582587887",
+"facebook:1884392005921278",
+"facebook:4270441579753295",
+"facebook:1803446647374740",
+"facebook:1803446187374786",
+"facebook:1884390205921458",
+"facebook:1700634061803963",
+"facebook:1700632205137482",
+"facebook:1803405650712173",
+"facebook:1803330494053022",
 "freelancer:40841258",
 "freelancer:40841106",
 "freelancer:40841419",
@@ -6485,9 +6532,9 @@
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1795967575,
-"freelancer": 1795967692,
-"reddit": 1795967692,
-"fbgroups": 1795967548,
+"freelancer": 1795991418,
+"reddit": 1795991418,
+"fbgroups": 1795991279,
 "fbsearch": 1795967564
 },
 "counters": {
@@ -6499,7 +6546,7 @@
 "gemini:2026-10-29": 123.0,
 "gemini:2026-10-30": 146.0,
 "gemini:2026-10-31": 114.0,
-"brightdata:records:2026-11": 1468.0,
+"brightdata:records:2026-11": 1483.0,
 "gemini:2026-11-01": 135.0,
 "gemini:2026-11-02": 105.0,
 "gemini:2026-11-03": 134.0,
@@ -6528,46 +6575,15 @@
 "gemini:2026-11-26": 120.0,
 "gemini:2026-11-27": 127.0,
 "gemini:2026-11-28": 94.0,
-"gemini:2026-11-29": 59.0
+"gemini:2026-11-29": 90.0
 },
 "leads": [],
 "stats": {
-"leads_total": 6,
-"seen_total": 6480,
-"pending_proposals": 2
+"leads_total": 1,
+"seen_total": 6527,
+"pending_proposals": 1
 },
 "pending_proposals": [
-{
-"id": "freelancer:40839168",
-"payload": {
-"id": "freelancer:40839168",
-"source": "freelancer",
-"title": "Configuración Odoo Inventario y Capacitación",
-"text": "Quiero dejar mi instancia de Odoo lista para operar de inmediato sin necesidad de desarrollo a medida. Necesito que configures, desde cero, los módulos de Inventario, Compras, Ventas y Facturación, asegurando que trabajen de forma integrada.\n\nAlcance específico\n• Crear un único almacén estructurado en tres zonas: recepción, almacenamiento y despacho, con reglas claras de movimiento interno.  \n• Definir rutas, ubicaciones y niveles de existencias mínimos para que las alertas funcionen correctamente.  \n• Cargar las unidades de medida, impuestos y monedas necesarias para el flujo de compras y ventas en México.  \n• Ajustar plantillas de productos, listas de precios y cotizaciones rápidas.  \n• Dejar operativas las plantillas de facturación electrónica y los reportes básicos de fin de mes.  \n\nCapacitación\nUna vez configurado, necesito una sesión práctica para mi equipo (máx. 4 personas) donde expliquemos los flujos clave: recepción de mercancía, traslado entre zonas, picking, órdenes de compra/venta y facturación.\n\nCriterios de selección\nValoraré tu experiencia previa implementando estos mismos módulos; compárteme casos concretos y el tiempo promedio que te toma una puesta en marcha similar. Si dominas shortcuts o buenas prácticas para almacenes con zonas internas, menciónalo.\n\nEntregable final\n• Sistema configurado y probado en mi base de datos.  \n• Guía breve (PDF o Google Doc) con los pasos operativos clave.  \n• Grabación o resumen de la capacitación en video.\nPresupuesto: 250.0-750.0 USD\nSkills: Python, Data Entry, Training, Software Architecture, ERP, Inventory Management",
-"url": "https://www.freelancer.com/projects/odoo/Configuraci-Odoo-Inventario-Capacitaci",
-"author": "",
-"extra": {
-"bids": 63,
-"bid_avg": 370.41269841269843,
-"budget": "Presupuesto: 250.0-750.0 USD",
-"budget_min": 250.0,
-"budget_max": 750.0,
-"currency": "USD",
-"price_type": "fixed",
-"hourly_commitment": null,
-"escrow": false,
-"country": null,
-"lang": "es"
-},
-"language": "es",
-"score": 90,
-"summary": "Empresa en México necesita configurar y capacitar en módulos de Odoo (Inventario, Compras, Ventas, Facturación).",
-"opener": "Hola, he implementado Odoo para inventarios y ventas en México varias veces. ¿Podemos agendar una llamada corta para revisar tus requerimientos?",
-"location": "México"
-},
-"created": 1795808929,
-"attempts": 1
-},
 {
 "id": "freelancer:40840242",
 "payload": {
@@ -6597,7 +6613,7 @@
 "location": null
 },
 "created": 1795891454,
-"attempts": 0
+"attempts": 1
 }
 ],
 "meta": {}

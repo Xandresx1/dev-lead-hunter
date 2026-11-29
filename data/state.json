@@ -1,5 +1,52 @@
 {
 "seen": [
+"freelancer:40841258",
+"freelancer:40841106",
+"freelancer:40841419",
+"freelancer:40841529",
+"freelancer:40841535",
+"freelancer:40841581",
+"freelancer:40841570",
+"freelancer:40841588",
+"freelancer:40841582",
+"freelancer:40841598",
+"freelancer:40841600",
+"freelancer:40841607",
+"freelancer:40841609",
+"freelancer:40841610",
+"freelancer:40841430",
+"freelancer:40841619",
+"freelancer:40841639",
+"freelancer:40841646",
+"freelancer:40841636",
+"freelancer:40841659",
+"freelancer:40841660",
+"freelancer:40841641",
+"freelancer:40841662",
+"freelancer:40841644",
+"freelancer:40841580",
+"freelancer:40841668",
+"freelancer:40841671",
+"freelancer:40841672",
+"twitter:2127048773293547888",
+"facebook:1500812142121579",
+"facebook:1693330628804965",
+"facebook:2235447163736631",
+"facebook:1874726707051313",
+"facebook:1920562219178890",
+"facebook:1700351858498850",
+"facebook:1884110732616072",
+"facebook:1700350608498975",
+"facebook:1700350458498990",
+"facebook:1700350198499016",
+"facebook:1884105159283296",
+"facebook:1884091255951353",
+"facebook:1884080309285781",
+"facebook:1803121484073923",
+"facebook:1803121260740612",
+"facebook:1803107814075290",
+"facebook:1803101010742637",
+"facebook:2948906458810625",
 "freelancer:40840750",
 "freelancer:40840758",
 "freelancer:40840811",
@@ -6437,11 +6484,11 @@
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
-"twitter": 1795891420,
-"freelancer": 1795933846,
-"reddit": 1795933846,
-"fbgroups": 1795933743,
-"fbsearch": 1795891411
+"twitter": 1795967575,
+"freelancer": 1795967692,
+"reddit": 1795967692,
+"fbgroups": 1795967548,
+"fbsearch": 1795967564
 },
 "counters": {
 "gemini:2026-10-25": 260.0,
@@ -6452,7 +6499,7 @@
 "gemini:2026-10-29": 123.0,
 "gemini:2026-10-30": 146.0,
 "gemini:2026-10-31": 114.0,
-"brightdata:records:2026-11": 1454.0,
+"brightdata:records:2026-11": 1468.0,
 "gemini:2026-11-01": 135.0,
 "gemini:2026-11-02": 105.0,
 "gemini:2026-11-03": 134.0,
@@ -6481,46 +6528,15 @@
 "gemini:2026-11-26": 120.0,
 "gemini:2026-11-27": 127.0,
 "gemini:2026-11-28": 94.0,
-"gemini:2026-11-29": 32.0
+"gemini:2026-11-29": 59.0
 },
 "leads": [],
 "stats": {
 "leads_total": 6,
-"seen_total": 6433,
-"pending_proposals": 3
+"seen_total": 6480,
+"pending_proposals": 2
 },
 "pending_proposals": [
-{
-"id": "freelancer:40838575",
-"payload": {
-"id": "freelancer:40838575",
-"source": "freelancer",
-"title": "Especialista en Mantenimiento Moodle",
-"text": "Estoy buscando apoyo técnico para actualizar, configurar y mejorar mi plataforma Moodle.  \nMi objetivo es contar con un entorno estable, seguro y optimizado que facilite la gestión de cursos y usuarios a largo plazo.\n\nQué espero que cubras  \n• Revisión del estado actual de Moodle y sus plugins.  \n• Actualización a la versión estable más reciente, con copia de seguridad previa.  \n• Configuración de temas, plugins y ajustes de rendimiento (caché, cron, optimización de base de datos).  \n• Mejora de la seguridad: certificados SSL, roles y permisos, políticas de contraseñas y copias de seguridad automatizadas.  \n• Documentación básica de los cambios realizados para futuras referencias.\n\nCómo presentar tu propuesta  \nNecesito propuestas detalladas de proyecto: explica el plan de trabajo, herramientas que utilizarás, hitos y tiempos estimados. Puedes añadir ejemplos de trabajos similares si los tienes, pero lo esencial es entender claramente tu enfoque.\n\nPlazo  \nNo tengo límite de tiempo estricto; valoro más la calidad y la fiabilidad de la solución que la velocidad.\nPresupuesto: 30.0-250.0 EUR\nSkills: PHP, Technical Support, MySQL, Website Management, Database Administration, Moodle",
-"url": "https://www.freelancer.com/projects/web-development/Especialista-Mantenimiento-Moodle",
-"author": "",
-"extra": {
-"bids": 77,
-"bid_avg": 115.57688311688312,
-"budget": "Presupuesto: 30.0-250.0 EUR",
-"budget_min": 30.0,
-"budget_max": 250.0,
-"currency": "EUR",
-"price_type": "fixed",
-"hourly_commitment": null,
-"escrow": false,
-"country": null,
-"lang": "es"
-},
-"language": "es",
-"score": 90,
-"summary": "Dueño de plataforma educativa busca experto en PHP, MySQL y Moodle para actualizar, configurar y optimizar el sistema.",
-"opener": "Hola, he leído tu requerimiento para el mantenimiento y actualización de Moodle. Tengo experiencia con PHP, MySQL y optimización de plataformas e-learning y me encantaría ayudarte.",
-"location": null
-},
-"created": 1795777256,
-"attempts": 5
-},
 {
 "id": "freelancer:40839168",
 "payload": {
@@ -6550,7 +6566,7 @@
 "location": "México"
 },
 "created": 1795808929,
-"attempts": 0
+"attempts": 1
 },
 {
 "id": "freelancer:40840242",

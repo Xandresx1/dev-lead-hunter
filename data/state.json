@@ -1,5 +1,39 @@
 {
 "seen": [
+"freelancer:40840750",
+"freelancer:40840758",
+"freelancer:40840811",
+"freelancer:40840836",
+"freelancer:40840922",
+"freelancer:40840987",
+"freelancer:40840983",
+"freelancer:40840971",
+"freelancer:40840992",
+"freelancer:40840999",
+"freelancer:40841002",
+"freelancer:40841000",
+"freelancer:40841009",
+"freelancer:40841011",
+"freelancer:40841025",
+"facebook:1883646799329132",
+"facebook:1699877148546321",
+"facebook:1699851928548843",
+"facebook:1883614929332319",
+"facebook:1883600176000461",
+"facebook:1699827348551301",
+"facebook:1695260812181338",
+"facebook:1699811078552928",
+"facebook:1802635134122558",
+"facebook:1695192862188133",
+"facebook:1802595690793169",
+"facebook:1802592484126823",
+"facebook:1802574940795244",
+"facebook:2948300672204537",
+"facebook:2948284795539458",
+"facebook:2948236738877597",
+"facebook:4268961036568016",
+"facebook:2948223912212213",
+"facebook:4268757093255077",
 "freelancer:40840009",
 "freelancer:40840516",
 "freelancer:40840541",
@@ -6404,9 +6438,9 @@
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1795891420,
-"freelancer": 1795910475,
-"reddit": 1795910475,
-"fbgroups": 1795891400,
+"freelancer": 1795933846,
+"reddit": 1795933846,
+"fbgroups": 1795933743,
 "fbsearch": 1795891411
 },
 "counters": {
@@ -6418,7 +6452,7 @@
 "gemini:2026-10-29": 123.0,
 "gemini:2026-10-30": 146.0,
 "gemini:2026-10-31": 114.0,
-"brightdata:records:2026-11": 1434.0,
+"brightdata:records:2026-11": 1454.0,
 "gemini:2026-11-01": 135.0,
 "gemini:2026-11-02": 105.0,
 "gemini:2026-11-03": 134.0,
@@ -6447,12 +6481,12 @@
 "gemini:2026-11-26": 120.0,
 "gemini:2026-11-27": 127.0,
 "gemini:2026-11-28": 94.0,
-"gemini:2026-11-29": 17.0
+"gemini:2026-11-29": 32.0
 },
 "leads": [],
 "stats": {
-"leads_total": 4,
-"seen_total": 6399,
+"leads_total": 6,
+"seen_total": 6433,
 "pending_proposals": 3
 },
 "pending_proposals": [
@@ -6485,7 +6519,7 @@
 "location": null
 },
 "created": 1795777256,
-"attempts": 4
+"attempts": 5
 },
 {
 "id": "freelancer:40839168",

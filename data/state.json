@@ -1,5 +1,57 @@
 {
 "seen": [
+"freelancer:40842908",
+"freelancer:40842940",
+"freelancer:40842945",
+"freelancer:40842998",
+"freelancer:40843000",
+"freelancer:40843023",
+"freelancer:40843035",
+"freelancer:40843042",
+"freelancer:40843127",
+"freelancer:40843134",
+"freelancer:40843169",
+"freelancer:40843175",
+"freelancer:40843176",
+"freelancer:40843181",
+"freelancer:40843189",
+"freelancer:40843204",
+"freelancer:40843207",
+"freelancer:40843195",
+"freelancer:40843208",
+"freelancer:40843210",
+"freelancer:40843223",
+"freelancer:40843203",
+"freelancer:40843241",
+"freelancer:40843245",
+"freelancer:40843250",
+"freelancer:40843249",
+"freelancer:40843252",
+"freelancer:40843261",
+"freelancer:40843270",
+"freelancer:40843269",
+"freelancer:40843271",
+"freelancer:40843274",
+"freelancer:40843277",
+"freelancer:40843268",
+"freelancer:40843286",
+"freelancer:40843295",
+"facebook:1701357841731585",
+"facebook:1885088452518300",
+"facebook:1885087169185095",
+"facebook:1701351565065546",
+"facebook:1885083829185429",
+"facebook:1885083789185433",
+"facebook:1804116807307724",
+"facebook:1804108907308514",
+"facebook:1696733125367440",
+"facebook:1804090107310394",
+"facebook:4271472049650248",
+"facebook:4271397836324336",
+"facebook:4271361576327962",
+"facebook:2949648372069767",
+"facebook:2949589205409017",
+"facebook:4270560213074765",
 "freelancer:40842087",
 "freelancer:40842104",
 "freelancer:40842145",
@@ -6562,11 +6614,11 @@
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
-"twitter": 1795967575,
-"freelancer": 1796010214,
-"reddit": 1796010214,
-"fbgroups": 1795991279,
-"fbsearch": 1795967564
+"twitter": 1796050362,
+"freelancer": 1796050504,
+"reddit": 1796050505,
+"fbgroups": 1796050326,
+"fbsearch": 1796050341
 },
 "counters": {
 "gemini:2026-10-25": 260.0,
@@ -6577,7 +6629,7 @@
 "gemini:2026-10-29": 123.0,
 "gemini:2026-10-30": 146.0,
 "gemini:2026-10-31": 114.0,
-"brightdata:records:2026-11": 1483.0,
+"brightdata:records:2026-11": 1503.0,
 "gemini:2026-11-01": 135.0,
 "gemini:2026-11-02": 105.0,
 "gemini:2026-11-03": 134.0,
@@ -6607,12 +6659,12 @@
 "gemini:2026-11-27": 127.0,
 "gemini:2026-11-28": 94.0,
 "gemini:2026-11-29": 90.0,
-"gemini:2026-11-30": 31.0
+"gemini:2026-11-30": 63.0
 },
 "leads": [],
 "stats": {
-"leads_total": 2,
-"seen_total": 6558,
+"leads_total": 4,
+"seen_total": 6610,
 "pending_proposals": 1
 },
 "pending_proposals": [
@@ -6645,7 +6697,7 @@
 "location": null
 },
 "created": 1795891454,
-"attempts": 2
+"attempts": 3
 }
 ],
 "meta": {}

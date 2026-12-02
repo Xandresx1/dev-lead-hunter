@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Full-Funnel Attribution Tracking</title>
+<style>
+:root{--c:#1e88e5;}
+*{box-sizing:border-box}body{margin:0;background:#0f141b;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Inter,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+.src{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:4px 10px}
+h1{color:var(--c);font-size:22px;line-height:1.25;margin:12px 0 6px}
+.meta{color:#94a3b8;font-size:13px;margin-bottom:14px}
+.card{background:#161d27;border:1px solid #243041;border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:#0f141b;border:1px solid #243041;border-radius:12px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--c)}.kpi span{font-size:12px;color:#94a3b8}
+.content{font-weight:700;white-space:pre-wrap;word-wrap:break-word}
+.proposal{white-space:pre-wrap;word-wrap:break-word;font-weight:600}
+.muted{color:#94a3b8;font-size:13px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;background:var(--c);color:#fff;margin-top:10px}
+.btn.alt{background:#243041;color:#e6edf3}
+.btn:active{transform:scale(.99)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#22c55e;color:#06130a;font-weight:700;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+a{color:var(--c)}
+</style></head><body><div class="wrap">
+<span class="src">🔵 Freelancer &middot; Lead 90/100</span>
+<h1>Full-Funnel Attribution Tracking</h1>
+<div class="meta">Empresario de múltiples ubicaciones necesita implementar un sistema de tracking de atribución full-funnel y conversiones offline integrando GoHighLevel, GTM, GA4 y CRMs.</div>
+<div class="card"><h2>Mensaje sugerido para abrir</h2><div class="proposal">Hi! I saw your post regarding full-funnel attribution tracking across GHL, GTM, and your ad platforms. I&#x27;ve set up similar server-side tracking and offline conversion pipelines. Let&#x27;s connect.</div><button class="btn" onclick="copyOpener()">📋 Copiar mensaje</button></div>
+<div class="card"><h2>Publicación original</h2><div class="content">Full-Funnel Attribution Tracking
+I run a multi-location site that lives in several GoHighLevel sub-accounts. Each location controls its own Google Ads, Meta/Facebook Ads, Bing Ads, social channels, and email automations. What I’m missing is airtight attribution.
+
+Here’s the journey I need to see, end-to-end:
+
+• A prospect clicks an organic search results Google, Meta, or Bing ad  or listing profile
+• They submit a web form, place a phone call, or book online  - we should trwcj detailed button and page interactions
+• Later, they may purchase in-store and that sale is logged inside ghl or a separate CRM/POS
+
+Every touch must be stitched together so I can open any dashboard and know exactly which organic search terms, campaign, ad group, or keyword drove the revenue. If the purchase happens offline, that conversion still needs to flow back into Google Ads, GA4, Meta, and Bing as an offline event—without dropping the original UTM or click ID.
+
+Technical expectations
+• Tag, trigger, and test everything in Google Tag Manager and GA4 (server-side or client-side—whatever keeps data intact).  
+• Push GCLID, FBCLID, MSCLKID or a custom UUID into GoHighLevel and the external CRM/POS.  
+• Reconcile leads and sales using email, phone, or a unique customer ID—whichever is available.  
+• Automate daily offline conversion uploads or API pushes to Google, Meta, and Bing so reporting remains current.
+
+Acceptance criteria
+1. Web forms, phone calls, online bookings, and in-store sales all appear inside GA4 with the correct source/medium and campaign.  
+2. Offline sales display inside Google Ads, Meta, and Bing within 24 hours and attribute back to the original ad click.  
+3. Cross-checking GoHighLevel against the CRM/POS shows matching customer journeys with no orphaned leads.
+
+If you’ve built similar full-funnel setups—especially across multiple GoHighLevel accounts—let’s talk specifics and timelines.we want a ver robust and detailed template built out that tracks many actions and retains first, second, and last attirbution details. This project should also manage the adding and removing various contacts and leads from our ads audiences and an automation to reduce spam calls.
+Presupuesto: 30.0-250.0 USD
+Skills: Google Adwords, Facebook Marketing, Google Analytics, Conversion Rate Optimization, Google Tag Management, Lead Generation</div>
+<a class="btn alt" href="https://www.freelancer.com/projects/lead-generation/Full-Funnel-Attribution-Tracking" target="_blank" rel="noopener">Abrir publicación en Freelancer</a></div>
+<div class="muted">Generado 2026-12-01 19:24 &middot; Dev Lead Hunter</div>
+<div class="toast" id="toast">Copiado</div>
+<textarea id="clip" style="position:fixed;left:-9999px;top:0"></textarea>
+<script>
+const DATA={"proposal": "", "opener": "Hi! I saw your post regarding full-funnel attribution tracking across GHL, GTM, and your ad platforms. I've set up similar server-side tracking and offline conversion pipelines. Let's connect.", "question": ""};
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),1600);}
+async function copyText(t,label){try{await navigator.clipboard.writeText(t);toast(label||'Copiado');}catch(e){const ta=document.getElementById('clip');ta.value=t;ta.select();document.execCommand('copy');toast(label||'Copiado');}}
+function copyProposal(){copyText(DATA.proposal,'Propuesta copiada');}
+function copyOpener(){copyText(DATA.opener,'Mensaje copiado');}
+function copyAll(){copyText(DATA.proposal+"\n\n"+(DATA.question?('Pregunta: '+DATA.question):''),'Todo copiado');}
+</script></div></body></html>

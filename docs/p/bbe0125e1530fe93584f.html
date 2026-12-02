@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>WordPress Post to Blogger Draft Post Migration</title>
+<style>
+:root{--c:#1e88e5;}
+*{box-sizing:border-box}body{margin:0;background:#0f141b;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Inter,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+.src{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:4px 10px}
+h1{color:var(--c);font-size:22px;line-height:1.25;margin:12px 0 6px}
+.meta{color:#94a3b8;font-size:13px;margin-bottom:14px}
+.card{background:#161d27;border:1px solid #243041;border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:#0f141b;border:1px solid #243041;border-radius:12px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--c)}.kpi span{font-size:12px;color:#94a3b8}
+.content{font-weight:700;white-space:pre-wrap;word-wrap:break-word}
+.proposal{white-space:pre-wrap;word-wrap:break-word;font-weight:600}
+.muted{color:#94a3b8;font-size:13px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;background:var(--c);color:#fff;margin-top:10px}
+.btn.alt{background:#243041;color:#e6edf3}
+.btn:active{transform:scale(.99)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#22c55e;color:#06130a;font-weight:700;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+a{color:var(--c)}
+</style></head><body><div class="wrap">
+<span class="src">🔵 Freelancer &middot; Lead 90/100</span>
+<h1>WordPress Post to Blogger Draft Post Migration</h1>
+<div class="meta">Dueño de web busca desarrollador para migrar 100 publicaciones de WordPress a borradores de Blogger conservando formato y multimedia.</div>
+<div class="card"><h2>Mensaje sugerido para abrir</h2><div class="proposal">Hi! I saw your project to migrate your WordPress posts to Blogger drafts. I can build a script or handle this migration smoothly ensuring all media and formatting are preserved. Let&#x27;s discuss the details.</div><button class="btn" onclick="copyOpener()">📋 Copiar mensaje</button></div>
+<div class="card"><h2>Publicación original</h2><div class="content">WordPress Post to Blogger Draft Post Migration
+I have roughly 100 published posts on my WordPress site, PrimePassages.com, that I want to move to a Blogger site. I want them to be moved in batches of ten at a time—into draft posts in my Blogger site at primepassages.blogspot.com. Each post needs to arrive as a Blogger draft so I can review, tweak, and publish at my own pace; you will therefore work only with draft-level access that I’ll grant to the blog.
+
+Exactly what I need copied  
+• Everything the public sees on the live WordPress post: title, body text, headings, internal and external links, embedded iframes, images, galleries, block quotes, embedded media, and any visible comments.  
+• Comments should appear beneath the main content in a clearly labeled “Comments” section so I can decide later whether to keep or delete them.  
+• Original publish dates must be retained so the timeline stays intact, but all drafts should show a single Blogger author name that I’ll specify.
+
+Formatting &amp; media handling  
+Images and other media should be uploaded directly into Blogger; it won&#x27;t be acceptable to hot-link to image files back at WordPress or any external source. All links inside the post should remain functional, pointing wherever they do now. HTML formatting, bold/italic emphasis, lists, and spacing need to look the same once the draft is rendered in Blogger’s preview.
+
+Workflow &amp; batches  
+1. Move the first batch of 10 posts.  
+2. Wait for my approval or notes.  
+3. If the job is done well, continue batch by batch until all are complete.
+
+Deliverable  
+• Batches on ten fully formatted Blogger drafts, each reflecting the criteria above.
+
+Tools you’ll likely use include a WordPress xml export file if desired, Blogger draft editor, and basic HTML cleanup utilities. Accuracy and attention to completeness and formatting detail will be the key factors for acceptance.
+
+There is no rush. It would be great to get two batches per week completed in the coming weeks.
+
+I prefer a fixed price per batch of ten posts. My budget is $10/batch.
+
+I am open to alternative workflow proposals if they save work an $.
+
+I will not respond to messages unless they are requests for clarification or they include a fixed price quote per batch and a an estimate of days per batch.
+Presupuesto: 10.0-30.0 USD
+Skills: PHP, XML, Data Entry, WordPress, CSS, HTML</div>
+<a class="btn alt" href="https://www.freelancer.com/projects/data-entry/WordPress-Post-Blogger-Draft-Post" target="_blank" rel="noopener">Abrir publicación en Freelancer</a></div>
+<div class="muted">Generado 2026-12-01 19:22 &middot; Dev Lead Hunter</div>
+<div class="toast" id="toast">Copiado</div>
+<textarea id="clip" style="position:fixed;left:-9999px;top:0"></textarea>
+<script>
+const DATA={"proposal": "", "opener": "Hi! I saw your project to migrate your WordPress posts to Blogger drafts. I can build a script or handle this migration smoothly ensuring all media and formatting are preserved. Let's discuss the details.", "question": ""};
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),1600);}
+async function copyText(t,label){try{await navigator.clipboard.writeText(t);toast(label||'Copiado');}catch(e){const ta=document.getElementById('clip');ta.value=t;ta.select();document.execCommand('copy');toast(label||'Copiado');}}
+function copyProposal(){copyText(DATA.proposal,'Propuesta copiada');}
+function copyOpener(){copyText(DATA.opener,'Mensaje copiado');}
+function copyAll(){copyText(DATA.proposal+"\n\n"+(DATA.question?('Pregunta: '+DATA.question):''),'Todo copiado');}
+</script></div></body></html>

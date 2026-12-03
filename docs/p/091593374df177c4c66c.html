@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Complete Neela Speak Onboarding Flow</title>
+<style>
+:root{--c:#1e88e5;}
+*{box-sizing:border-box}body{margin:0;background:#0f141b;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Inter,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+.src{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:4px 10px}
+h1{color:var(--c);font-size:22px;line-height:1.25;margin:12px 0 6px}
+.meta{color:#94a3b8;font-size:13px;margin-bottom:14px}
+.card{background:#161d27;border:1px solid #243041;border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:#0f141b;border:1px solid #243041;border-radius:12px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--c)}.kpi span{font-size:12px;color:#94a3b8}
+.content{font-weight:700;white-space:pre-wrap;word-wrap:break-word}
+.proposal{white-space:pre-wrap;word-wrap:break-word;font-weight:600}
+.muted{color:#94a3b8;font-size:13px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;background:var(--c);color:#fff;margin-top:10px}
+.btn.alt{background:#243041;color:#e6edf3}
+.btn:active{transform:scale(.99)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#22c55e;color:#06130a;font-weight:700;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+a{color:var(--c)}
+</style></head><body><div class="wrap">
+<span class="src">🔵 Freelancer &middot; Lead 90/100</span>
+<h1>Complete Neela Speak Onboarding Flow</h1>
+<div class="meta">Dueño de app web Neela Speak busca desarrollador para completar el hito final de onboarding y flujo de práctica guiada.</div>
+<div class="card"><h2>Mensaje sugerido para abrir</h2><div class="proposal">Hi there! I saw your project for Neela Speak 2.0 onboarding. I have solid experience with web apps and audio features, and I&#x27;d love to help you complete this milestone.</div><button class="btn" onclick="copyOpener()">📋 Copiar mensaje</button></div>
+<div class="card"><h2>Publicación original</h2><div class="content">Complete Neela Speak Onboarding Flow
+Project title
+Neela Speak 2.0 Final Milestone — Welcome, Speaking Check, and Guided Lesson
+Project description
+I’m looking for a developer to complete the final planned milestone for Neela Speak 2.0, an existing English-speaking practice web app. It helps adults who learned English as a second language speak more confidently in everyday and professional situations. Many of our intended learners speak Indian English.
+
+The app already has Free Conversation, Coach Me as I Speak, and How do I say…?, with audio replay and slower playback. This project gives a first-time learner a clear path from opening the app to completing a useful speaking exercise independently.
+1. First-time welcome
+- Add a short, friendly welcome that explains Free Conversation and Coach Me as I Speak. Let learners read it before starting a voice session and refer back to it through the existing How to use Neela guide.
+- Offer two clear choices: Try a speaking check or Start practicing.
+- Use a warm, reassuring tone. The goal is to help learners speak clearly and confidently in their own voice, one step at a time.
+2. Optional speaking check
+- Ask the learner to read one short sentence aloud and answer one everyday question in their own words. For example, “Imagine it’s your first day with a new team. How would you introduce yourself?”
+- Give a brief result based on what the learner said: one strength, one skill to work on, and a button to start the recommended practice. Tailor the practice focus within the first lesson to the learner’s response.
+- Allow a retry if the audio is unclear and make it easy to skip the check. Present the result as a suggested starting point so the learner knows what to practice first.
+3. One guided lesson — Introduce yourself in a meeting
+- Neela models a short introduction. The learner listens, then introduces themselves in their own words.
+- Neela offers one encouraging tip when useful, says the improved wording aloud, and invites an optional second try. Reuse Replay and Say Slowly where practical.
+- End with a brief recap of one thing the learner did well and one phrase to remember. Make the lesson available from Practice and from the speaking-check result.
+- Add three useful expressions to the lesson recap. For each, show what it means, when to use it, and a short spoken example the learner can replay. Use the existing audio controls where practical. Example expressions:
+  - “I’ll be working with the support team.” A simple way to explain your role.
+  - “I’m looking forward to working with you.” A friendly way to end an introduction.
+  - “I’m still getting up to speed.” A common idiom for learning how things work in a new role.
+4. Testing and handoff
+- Deliver the work on the existing test site for my review before any production release.
+- Demonstrate the complete first-time flow and the skip path on desktop and mobile. Check microphone access, retry after unclear audio, phrase playback, and the existing daily</div>
+<a class="btn alt" href="https://www.freelancer.com/projects/javascript/Complete-Neela-Speak-Onboarding-Flow" target="_blank" rel="noopener">Abrir publicación en Freelancer</a></div>
+<div class="muted">Generado 2026-12-03 16:22 &middot; Dev Lead Hunter</div>
+<div class="toast" id="toast">Copiado</div>
+<textarea id="clip" style="position:fixed;left:-9999px;top:0"></textarea>
+<script>
+const DATA={"proposal": "", "opener": "Hi there! I saw your project for Neela Speak 2.0 onboarding. I have solid experience with web apps and audio features, and I'd love to help you complete this milestone.", "question": ""};
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),1600);}
+async function copyText(t,label){try{await navigator.clipboard.writeText(t);toast(label||'Copiado');}catch(e){const ta=document.getElementById('clip');ta.value=t;ta.select();document.execCommand('copy');toast(label||'Copiado');}}
+function copyProposal(){copyText(DATA.proposal,'Propuesta copiada');}
+function copyOpener(){copyText(DATA.opener,'Mensaje copiado');}
+function copyAll(){copyText(DATA.proposal+"\n\n"+(DATA.question?('Pregunta: '+DATA.question):''),'Todo copiado');}
+</script></div></body></html>

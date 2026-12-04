@@ -1,5 +1,65 @@
 {
 "seen": [
+"freelancer:40847177",
+"freelancer:40850207",
+"freelancer:40850210",
+"freelancer:40850229",
+"freelancer:40850262",
+"freelancer:40850269",
+"freelancer:40850285",
+"freelancer:40850398",
+"freelancer:40850440",
+"freelancer:40850508",
+"freelancer:40850509",
+"freelancer:40850512",
+"freelancer:40850522",
+"freelancer:40850602",
+"freelancer:40850639",
+"freelancer:40850678",
+"freelancer:40850683",
+"freelancer:40850684",
+"freelancer:40850309",
+"freelancer:40850693",
+"freelancer:40850698",
+"freelancer:40850714",
+"freelancer:40850721",
+"freelancer:40850727",
+"freelancer:40850732",
+"freelancer:40850740",
+"freelancer:40850745",
+"freelancer:40850759",
+"freelancer:40850749",
+"freelancer:40850764",
+"freelancer:40850765",
+"freelancer:40850755",
+"freelancer:40850773",
+"freelancer:40850776",
+"freelancer:40850775",
+"freelancer:40850779",
+"freelancer:40850781",
+"freelancer:40850766",
+"freelancer:40850783",
+"freelancer:40850786",
+"freelancer:40850788",
+"freelancer:40850791",
+"freelancer:40850792",
+"twitter:2128042885413028017",
+"twitter:2128917398539395306",
+"facebook:1889566695403809",
+"facebook:1889566622070483",
+"facebook:1705960314604671",
+"facebook:1705959221271447",
+"facebook:1705958101271559",
+"facebook:1808449956874409",
+"facebook:1808449896874415",
+"facebook:1705954317938604",
+"facebook:1889553545405124",
+"facebook:1808425790210159",
+"facebook:1701230758251010",
+"facebook:4278066165657503",
+"facebook:1701112641596155",
+"facebook:4277857819011671",
+"facebook:1700866958287390",
 "freelancer:40849999",
 "freelancer:40849928",
 "freelancer:40849885",
@@ -6944,10 +7004,10 @@
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
-"twitter": 1796332851,
-"freelancer": 1796381390,
-"reddit": 1796381390,
-"fbgroups": 1796381294,
+"twitter": 1796412967,
+"freelancer": 1796413194,
+"reddit": 1796413194,
+"fbgroups": 1796412931,
 "fbsearch": 1796381312
 },
 "counters": {
@@ -6990,17 +7050,17 @@
 "gemini:2026-11-28": 94.0,
 "gemini:2026-11-29": 90.0,
 "gemini:2026-11-30": 63.0,
-"brightdata:records:2026-12": 111.0,
+"brightdata:records:2026-12": 128.0,
 "gemini:2026-12-01": 40.0,
 "gemini:2026-12-02": 90.0,
 "gemini:2026-12-03": 44.0,
-"gemini:2026-12-04": 11.0
+"gemini:2026-12-04": 54.0
 },
 "leads": [],
 "stats": {
-"leads_total": 15,
-"seen_total": 6940,
-"pending_proposals": 3
+"leads_total": 5,
+"seen_total": 7000,
+"pending_proposals": 5
 },
 "pending_proposals": [
 {
@@ -7032,7 +7092,7 @@
 "location": null
 },
 "created": 1796333060,
-"attempts": 1
+"attempts": 2
 },
 {
 "id": "freelancer:40848048",
@@ -7094,6 +7154,68 @@
 "location": "Latinoamérica"
 },
 "created": 1796381350,
+"attempts": 0
+},
+{
+"id": "freelancer:40850749",
+"payload": {
+"id": "freelancer:40850749",
+"source": "freelancer",
+"title": "Ecosistema IA para Gestión empresa de servicios agropecuarios",
+"text": "Búsqueda de freelancer especializado en Inteligencia Artificial y automatización empresarial\n\nBuscamos un profesional o equipo especializado en IA, automatización y desarrollo de agentes inteligentes para diseñar e implementar un ecosistema integral de inteligencia artificial para nuestra empresa de servicios agropecuarios.\n\nEl objetivo es desarrollar un sistema de trabajo compuesto por distintos agentes de IA especializados y conectados entre sí, que funcionen como un equipo virtual de asistencia para las diferentes áreas de la empresa.\n\nBuscamos automatizar y optimizar:\n\t•\tAdministración y finanzas: seguimiento de facturación, cobranzas, pagos, cuentas pendientes, costos, ingresos, rentabilidad y generación de informes financieros.\n\t•\tGestión comercial: implementación de CRM, administración de clientes, presupuestos, cotizaciones, seguimiento de oportunidades y comunicaciones por correo electrónico y WhatsApp.\n\t•\tMarketing y desarrollo de negocios: estudios de mercado y competencia, identificación de potenciales clientes, planificación de estrategias comerciales, gestión de redes sociales, generación de contenidos, campañas publicitarias y desarrollo de una página web para potenciar nuestro posicionamiento y alcance regional.\n\t•\tGestión operativa: organización y seguimiento de servicios, clientes, establecimientos, equipos de trabajo, tareas pendientes e indicadores de rendimiento.\n\t•\tDirección y control: desarrollo de tableros de gestión e informes que permitan visualizar el estado general de la empresa y facilitar la toma de decisiones.\n\nBuscamos que el profesional se encargue del diagnóstico, diseño e implementación de toda la arquitectura tecnológica, seleccionando las mejores herramientas, modelos de IA, planes y plataformas de integración y automatización (Make, n8n, Zapier u otras), optimizando costos y asegurando que todas las herramientas puedan trabajar coordinadamente.\n\nUn requisito fundamental es la capacitación y transferencia de conocimientos. Necesitamos que, una vez implementado el sistema, nos capaciten para utilizarlo, administrarlo, supervisarlo, modificarlo y seguir incorporando funcionalidades y agentes de manera independiente, sin generar dependencia permanente del desarrollador.\n\nBuscamos una solución integral, escalable y adaptada a las necesidades reales del negocio, que nos permita contar con un verdadero equipo virtual de asistentes inteligentes, centralizando la interacción y facilitando la gestión de todas las áreas de la empresa.\n\nSolicitamos propuestas que incluyan metodología de trabajo, herramientas recomendadas, alcance de la implementación, tiempos, costos de desarrollo y costos recurrentes de licencias o suscripciones.\nPresupuesto: 30.0-250.0 USD\nSkills: CRM, Data Analysis, Automation, AI Chatbot Development, AI Model Development, AI Development",
+"url": "https://www.freelancer.com/projects/ai-automation/Ecosistema-para-Gesti-empresa-servicios",
+"author": "",
+"extra": {
+"bids": 66,
+"bid_avg": 126.45454545454545,
+"budget": "Presupuesto: 30.0-250.0 USD",
+"budget_min": 30.0,
+"budget_max": 250.0,
+"currency": "USD",
+"price_type": "fixed",
+"hourly_commitment": null,
+"escrow": false,
+"country": null,
+"lang": "es"
+},
+"language": "es",
+"score": 90,
+"summary": "Empresa de servicios agropecuarios busca freelancer especializado en IA y automatización para crear un ecosistema integral de gestión.",
+"opener": "Hola, vi su búsqueda para implementar un ecosistema de IA en su empresa agropecuaria y me interesa mucho. ¿Podríamos agendar una breve llamada para conversar sobre los requerimientos?",
+"location": null
+},
+"created": 1796413047,
+"attempts": 0
+},
+{
+"id": "freelancer:40850602",
+"payload": {
+"id": "freelancer:40850602",
+"source": "freelancer",
+"title": "App móvil para control de patio",
+"text": "Título del proyecto\nApp móvil para control de patio de camiones con escaneo de QR, modo sin conexión y exportación a Excel\n\nDescripción\n\nBusco desarrollador o equipo para crear una aplicación móvil que registre los vehículos estacionados en un patio de camiones de una operación industrial. Hoy el registro se hace en papel y después se pasa a Excel. Eso genera errores y toma mucho tiempo. Ya tengo un prototipo funcional como referencia, que mostraré a los candidatos preseleccionados.\n\nUsuarios y entorno\n\n2 a 4 registradores en turnos rotativos y supervisores que consultan datos y descargan reportes.\nUso al aire libre, con sol, polvo, a veces con guantes y en sectores con mala señal.\n\nFunciones de la primera versión\n\nRegistro por espacio\nNúmero de espacio con botones + y -. Después de guardar, avanza solo al espacio siguiente.\nTipo de unidad: camión 3/4, tracto solo, semirremolque solo, o tracto + semirremolque.\nPatente del tracto o camión y patente del semirremolque.\nCategoría del semirremolque: rampla, cama baja, batea, tolva, drop neck, silo, sider u otros (con campo de detalle).\nEmpresa del tracto y del semirremolque por separado.\nEstado cargado o vacío (no aplica al tracto solo).\nObservaciones, fecha y hora automáticas (editables) y nombre del usuario.\nEscaneo de QR\nLectura con la cámara en vivo y, como respaldo, desde una foto.\nAutocompletado de los campos. Si se escanean el tracto y el semirremolque, se unen en un solo registro.\nIngreso manual cuando el equipo no tiene etiqueta.\nCompatibilidad con etiquetas ya impresas, que usan un formato de texto con campos separados por \"|\". Daré el detalle al proveedor seleccionado.\nGeneración de etiquetas QR\nEtiqueta con QR, patente en grande, tipo de unidad y empresa.\nDescarga en PNG o PDF. Deseable: varias etiquetas por hoja.\nValidaciones\nAviso si un espacio o una patente ya se registraron ese día.\nFormato de patente chilena, en mayúsculas y sin espacios.\nRevisión diaria\nLista de registros por día, ordenada por espacio.\nEdición y eliminación de registros, con confirmación antes de eliminar.\nResumen automático del día\nTotal de equipos, cargados y vacíos.\nDesglose por tipo de unidad y por categoría de semirremolque.\nDías de permanencia\nCálculo automático de los días que lleva cada patente, comparando los registros de días consecutivos.\nImportación inicial desde Excel de las fechas de ingreso de los equipos que ya están en el patio.\nExportación a Excel\nPor rango de fechas, con atajos para día, semana de turno (miércoles a martes) y mes.\nHojas de registros, resumen diario y permanencia.\nModo sin conexión\nGuardado local y sincronización automática cuando vuelve la señal.\nIndicador de registros pendientes por subir.\nUsuarios y roles\nInicio de sesión individual.\nRol registrador y rol supervisor o administrador (gestión de usuarios y reportes).\nDatos sincronizados en tiempo real para todos los usuarios.\n\nRequisitos técnicos\n\nAndroid e iOS, en equipos de gama media. Se acepta PWA o app nativa: explica en tu propuesta cuál recomiendas y por qué.\nInterfaz en español, con botones grandes, alto contraste y pocos pasos por registro.\nDatos en la nube con respaldo automático. Indica dónde se alojan y si pueden quedar en una cuenta corporativa (Google Workspace o Microsoft 365).\nAcceso solo para usuarios autorizados.\nEl código fuente y los datos quedan en propiedad del cliente, en un repositorio a su nombre.\nPreferencia por soluciones sin licencias por usuario. Si las hay, detállalas.\n\nEntregables\n\nApp publicada y funcionando.\nCódigo fuente y documentación técnica.\nManual de uso breve y una sesión de capacitación.\n3 meses de garantía después de la entrega.\n\nCriterio de aceptación\nUna semana de prueba en terreno, en paralelo con el método actual. La app debe funcionar con señal débil, leer las etiquetas existentes y generar el Excel con los datos correctos.\n\nSegunda etapa (cotizar aparte, opcional)\nControl de certificados con alertas de vencimiento, panel web con estadísticas, fotos adjuntas, envío automático del resumen por correo y registro de entradas y salidas.\n\nTu propuesta debe incluir\n\nTecnología propuesta y su justificación.\nPlazo total y por etapa.\nCosto total, desglosado por etapa.\nCostos mensuales estimados (servidor, base de datos, licencias).\nCosto de soporte después de la garantía.\nEjemplos de trabajos similares, sobre todo apps con modo sin conexión o escaneo de QR.\n\nPara confirmar que leíste la descripción completa, comienza tu propuesta con la palabra PATIO. No revisaré las propuestas genéricas.\nPresupuesto: 30.0-250.0 USD\nSkills: Mobile App Development, Excel, Android, Software Testing, Technical Documentation, App Development",
+"url": "https://www.freelancer.com/projects/android/App-vil-para-control-patio",
+"author": "",
+"extra": {
+"bids": 79,
+"bid_avg": 152.20253164556962,
+"budget": "Presupuesto: 30.0-250.0 USD",
+"budget_min": 30.0,
+"budget_max": 250.0,
+"currency": "USD",
+"price_type": "fixed",
+"hourly_commitment": null,
+"escrow": false,
+"country": null,
+"lang": "es"
+},
+"language": "es",
+"score": 95,
+"summary": "Empresa industrial busca desarrollador para crear una aplicación móvil de control de patio de camiones con escaneo QR, modo offline y Excel.",
+"opener": "Hola, vi tu proyecto para la app móvil de control de patio de camiones y tengo experiencia desarrollando soluciones offline con escaneo QR. ¿Conversamos?",
+"location": null
+},
+"created": 1796413133,
 "attempts": 0
 }
 ],

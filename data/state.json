@@ -1,5 +1,49 @@
 {
 "seen": [
+"freelancer:40848002",
+"freelancer:40850942",
+"freelancer:40851152",
+"freelancer:40851393",
+"freelancer:40851480",
+"freelancer:40851484",
+"freelancer:40851472",
+"freelancer:40851525",
+"freelancer:40851536",
+"freelancer:40851537",
+"freelancer:40851546",
+"freelancer:40851547",
+"freelancer:40851552",
+"freelancer:40851569",
+"freelancer:40851581",
+"freelancer:40851611",
+"freelancer:40851623",
+"freelancer:40851606",
+"freelancer:40851624",
+"freelancer:40851626",
+"freelancer:40851625",
+"freelancer:40851630",
+"freelancer:40851629",
+"freelancer:40851635",
+"freelancer:40851637",
+"freelancer:40851634",
+"freelancer:40851638",
+"freelancer:40851639",
+"freelancer:40851592",
+"facebook:4278664418931011",
+"facebook:1808709846848420",
+"facebook:1706234557910580",
+"facebook:1889822388711573",
+"facebook:1706233394577363",
+"facebook:1808706313515440",
+"facebook:1889819998711812",
+"facebook:1889817292045416",
+"facebook:1889817075378771",
+"facebook:1706224004578302",
+"facebook:2955362741498330",
+"facebook:4278575712273215",
+"facebook:1701464494894303",
+"facebook:1701366714904081",
+"facebook:1701360611571358",
 "freelancer:40850368",
 "freelancer:40850812",
 "freelancer:40850819",
@@ -7045,9 +7089,9 @@
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1796412967,
-"freelancer": 1796436829,
-"reddit": 1796436829,
-"fbgroups": 1796436614,
+"freelancer": 1796467819,
+"reddit": 1796467819,
+"fbgroups": 1796467694,
 "fbsearch": 1796436629
 },
 "counters": {
@@ -7090,17 +7134,17 @@
 "gemini:2026-11-28": 94.0,
 "gemini:2026-11-29": 90.0,
 "gemini:2026-11-30": 63.0,
-"brightdata:records:2026-12": 128.0,
+"brightdata:records:2026-12": 149.0,
 "gemini:2026-12-01": 40.0,
 "gemini:2026-12-02": 90.0,
 "gemini:2026-12-03": 44.0,
 "gemini:2026-12-04": 54.0,
-"gemini:2026-12-05": 37.0
+"gemini:2026-12-05": 63.0
 },
 "leads": [],
 "stats": {
-"leads_total": 6,
-"seen_total": 7040,
+"leads_total": 3,
+"seen_total": 7084,
 "pending_proposals": 5
 },
 "pending_proposals": [
@@ -7133,7 +7177,7 @@
 "location": null
 },
 "created": 1796333060,
-"attempts": 3
+"attempts": 4
 },
 {
 "id": "freelancer:40848048",
@@ -7260,8 +7304,5 @@
 "attempts": 0
 }
 ],
-"meta": {
-"brightdata:snapshot": "sd_mx9rq1322q8hw0r7dc",
-"brightdata:snapshot_ts": "1796436186"
-}
+"meta": {}
 }

@@ -1,5 +1,45 @@
 {
 "seen": [
+"freelancer:40850368",
+"freelancer:40850812",
+"freelancer:40850819",
+"freelancer:40850846",
+"freelancer:40850849",
+"freelancer:40850851",
+"freelancer:40850860",
+"freelancer:40847199",
+"freelancer:40850893",
+"freelancer:40850900",
+"freelancer:40850902",
+"freelancer:40850923",
+"freelancer:40850938",
+"freelancer:40850943",
+"freelancer:40850952",
+"freelancer:40850962",
+"freelancer:40850966",
+"freelancer:40850972",
+"freelancer:40850976",
+"freelancer:40850978",
+"freelancer:40850983",
+"freelancer:40850982",
+"freelancer:40850991",
+"freelancer:40851027",
+"freelancer:40851049",
+"freelancer:40851052",
+"freelancer:40851060",
+"freelancer:40851059",
+"freelancer:40851054",
+"freelancer:40851063",
+"freelancer:40851044",
+"freelancer:40851064",
+"freelancer:40851068",
+"freelancer:40851070",
+"freelancer:40851077",
+"freelancer:40851078",
+"freelancer:40851076",
+"freelancer:40851075",
+"freelancer:40851082",
+"freelancer:40851080",
 "freelancer:40847177",
 "freelancer:40850207",
 "freelancer:40850210",
@@ -7005,10 +7045,10 @@
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1796412967,
-"freelancer": 1796413194,
-"reddit": 1796413194,
-"fbgroups": 1796412931,
-"fbsearch": 1796381312
+"freelancer": 1796436829,
+"reddit": 1796436829,
+"fbgroups": 1796436614,
+"fbsearch": 1796436629
 },
 "counters": {
 "gemini:2026-10-25": 260.0,
@@ -7054,12 +7094,13 @@
 "gemini:2026-12-01": 40.0,
 "gemini:2026-12-02": 90.0,
 "gemini:2026-12-03": 44.0,
-"gemini:2026-12-04": 54.0
+"gemini:2026-12-04": 54.0,
+"gemini:2026-12-05": 37.0
 },
 "leads": [],
 "stats": {
-"leads_total": 5,
-"seen_total": 7000,
+"leads_total": 6,
+"seen_total": 7040,
 "pending_proposals": 5
 },
 "pending_proposals": [
@@ -7092,7 +7133,7 @@
 "location": null
 },
 "created": 1796333060,
-"attempts": 2
+"attempts": 3
 },
 {
 "id": "freelancer:40848048",
@@ -7219,5 +7260,8 @@
 "attempts": 0
 }
 ],
-"meta": {}
+"meta": {
+"brightdata:snapshot": "sd_mx9rq1322q8hw0r7dc",
+"brightdata:snapshot_ts": "1796436186"
+}
 }

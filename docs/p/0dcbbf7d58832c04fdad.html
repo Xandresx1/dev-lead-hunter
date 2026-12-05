@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>AI Triage &amp; Clinic Automation</title>
+<style>
+:root{--c:#1e88e5;}
+*{box-sizing:border-box}body{margin:0;background:#0f141b;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Inter,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+.src{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:4px 10px}
+h1{color:var(--c);font-size:22px;line-height:1.25;margin:12px 0 6px}
+.meta{color:#94a3b8;font-size:13px;margin-bottom:14px}
+.card{background:#161d27;border:1px solid #243041;border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:#0f141b;border:1px solid #243041;border-radius:12px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--c)}.kpi span{font-size:12px;color:#94a3b8}
+.content{font-weight:700;white-space:pre-wrap;word-wrap:break-word}
+.proposal{white-space:pre-wrap;word-wrap:break-word;font-weight:600}
+.muted{color:#94a3b8;font-size:13px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;background:var(--c);color:#fff;margin-top:10px}
+.btn.alt{background:#243041;color:#e6edf3}
+.btn:active{transform:scale(.99)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#22c55e;color:#06130a;font-weight:700;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+a{color:var(--c)}
+</style></head><body><div class="wrap">
+<span class="src">🔵 Freelancer &middot; Lead 90/100</span>
+<h1>AI Triage &amp; Clinic Automation</h1>
+<div class="meta">Una empresa médica busca desarrollar un sistema de triaje con IA, automatización de citas y un panel administrativo.</div>
+<div class="card"><h2>Mensaje sugerido para abrir</h2><div class="proposal">Hi there! I saw your post about building the AI triage and clinic automation system. I have strong experience in AI bots, secure healthcare data handling, and custom web/mobile APIs. Let&#x27;s talk!</div><button class="btn" onclick="copyOpener()">📋 Copiar mensaje</button></div>
+<div class="card"><h2>Publicación original</h2><div class="content">AI Triage &amp; Clinic Automation
+I’m developing a medical-grade AI system that guides patients through an initial symptom interview, recommends the appropriate level of care, and then hands staff everything they need to act quickly. The core of the build is an intuitive triage conversation: the bot must ask relevant follow-up questions, identify red-flag symptoms, and clearly state whether the patient should book an in-person visit, telehealth slot, or seek emergency help.  
+
+Around that engine I also want seamless workflow support—automatic appointment scheduling or rescheduling, and generation of the basic intake paperwork—so doctors, patients, and clinic staff all interact with a single interface instead of juggling multiple tools. Secure handling of health data and an audit trail for every decision are non-negotiable.
+
+Deliverables  
+• A working triage dialogue module that can be accessed from web and mobile  
+• APIs or webhooks that push confirmed appointments and completed forms straight into our existing scheduling system  
+• Admin dashboard for clinicians to review transcripts, override recommendations, and adjust question templates  
+• Deployment guide and source code so we can host it in our own environment
+
+Acceptance criteria will be met once a test patient can complete a symptom interview, receive an accurate care-level recommendation, and book a slot without staff intervention, while the clinician side correctly receives the transcript and auto-filled forms.
+
+Medical Schemes must be tied into the Automatic submission of claims through the Clinician Portal, across all Medical Aids. Altron or Healthbridge mustt be utilised as the API to connect to the South African Medical Aid Schemes
+
+Doctors must be able to upload Scripts and SOAP Notes. ICD 10 Codes must be integrated into the application
+
+The full loop covers 5 areas, each a project in itself: registration and triage, doctor review and uploads, invoicing with medical aid claims, PayGate and cash payments, and a booking portal that finds doctors by location.
+
+It&#x27;s also sensitive. Patient health data is special personal information under POPIA, and a breach can mean fines of up to R10 million and lost patient trust. Doctors will act on the triage results, and a wrong ICD-10 code means a rejected claim. Encryption, access controls, audit logs and clinical testing is a non negotiable
+Presupuesto: 1500.0-3000.0 USD
+Skills: PHP, Software Architecture, MySQL, HTML, API Development, AI Chatbot</div>
+<a class="btn alt" href="https://www.freelancer.com/projects/php/Triage-Clinic-Automation" target="_blank" rel="noopener">Abrir publicación en Freelancer</a></div>
+<div class="muted">Generado 2026-12-05 14:05 &middot; Dev Lead Hunter</div>
+<div class="toast" id="toast">Copiado</div>
+<textarea id="clip" style="position:fixed;left:-9999px;top:0"></textarea>
+<script>
+const DATA={"proposal": "", "opener": "Hi there! I saw your post about building the AI triage and clinic automation system. I have strong experience in AI bots, secure healthcare data handling, and custom web/mobile APIs. Let's talk!", "question": ""};
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),1600);}
+async function copyText(t,label){try{await navigator.clipboard.writeText(t);toast(label||'Copiado');}catch(e){const ta=document.getElementById('clip');ta.value=t;ta.select();document.execCommand('copy');toast(label||'Copiado');}}
+function copyProposal(){copyText(DATA.proposal,'Propuesta copiada');}
+function copyOpener(){copyText(DATA.opener,'Mensaje copiado');}
+function copyAll(){copyText(DATA.proposal+"\n\n"+(DATA.question?('Pregunta: '+DATA.question):''),'Todo copiado');}
+</script></div></body></html>

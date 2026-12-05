@@ -1,5 +1,63 @@
 {
 "seen": [
+"freelancer:40850317",
+"freelancer:40851693",
+"freelancer:40851729",
+"freelancer:40851735",
+"freelancer:40851812",
+"freelancer:40851815",
+"freelancer:40831992",
+"freelancer:40851924",
+"freelancer:40851931",
+"freelancer:40851971",
+"freelancer:40851990",
+"freelancer:40851993",
+"freelancer:40852003",
+"freelancer:40852027",
+"freelancer:40852041",
+"freelancer:40852043",
+"freelancer:40852053",
+"freelancer:40852057",
+"freelancer:40852058",
+"freelancer:40852065",
+"freelancer:40852077",
+"freelancer:40852084",
+"freelancer:40852073",
+"freelancer:40852090",
+"freelancer:40852091",
+"freelancer:40852095",
+"freelancer:40852101",
+"freelancer:40852107",
+"freelancer:40852110",
+"freelancer:40852112",
+"freelancer:40852113",
+"freelancer:40852115",
+"freelancer:40852117",
+"freelancer:40852122",
+"freelancer:40852128",
+"freelancer:40852129",
+"twitter:2129237507753513299",
+"facebook:1211088561492389",
+"facebook:2777602752702885",
+"facebook:2200562650654402",
+"facebook:2553607918718180",
+"facebook:1542081687808674",
+"facebook:1890654055295073",
+"facebook:1809512393434832",
+"facebook:1707105391156830",
+"facebook:1809512260101512",
+"facebook:1707104877823548",
+"facebook:1707102344490468",
+"facebook:1707102091157160",
+"facebook:1890640881963057",
+"facebook:4279824255481694",
+"facebook:4279800328817420",
+"facebook:1809459990106739",
+"facebook:1702263974814355",
+"facebook:4279596392171147",
+"facebook:1702061744834578",
+"facebook:1702011164839636",
+"facebook:1701809778193108",
 "freelancer:40848002",
 "freelancer:40850942",
 "freelancer:40851152",
@@ -7088,11 +7146,11 @@
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
-"twitter": 1796412967,
-"freelancer": 1796467819,
-"reddit": 1796467819,
-"fbgroups": 1796467694,
-"fbsearch": 1796436629
+"twitter": 1796497469,
+"freelancer": 1796497634,
+"reddit": 1796497634,
+"fbgroups": 1796497438,
+"fbsearch": 1796497458
 },
 "counters": {
 "gemini:2026-10-25": 260.0,
@@ -7134,18 +7192,18 @@
 "gemini:2026-11-28": 94.0,
 "gemini:2026-11-29": 90.0,
 "gemini:2026-11-30": 63.0,
-"brightdata:records:2026-12": 149.0,
+"brightdata:records:2026-12": 169.0,
 "gemini:2026-12-01": 40.0,
 "gemini:2026-12-02": 90.0,
 "gemini:2026-12-03": 44.0,
 "gemini:2026-12-04": 54.0,
-"gemini:2026-12-05": 63.0
+"gemini:2026-12-05": 100.0
 },
 "leads": [],
 "stats": {
-"leads_total": 3,
-"seen_total": 7084,
-"pending_proposals": 5
+"leads_total": 10,
+"seen_total": 7142,
+"pending_proposals": 6
 },
 "pending_proposals": [
 {
@@ -7177,7 +7235,7 @@
 "location": null
 },
 "created": 1796333060,
-"attempts": 4
+"attempts": 5
 },
 {
 "id": "freelancer:40848048",
@@ -7301,6 +7359,37 @@
 "location": null
 },
 "created": 1796413133,
+"attempts": 0
+},
+{
+"id": "freelancer:40851993",
+"payload": {
+"id": "freelancer:40851993",
+"source": "freelancer",
+"title": "Etiquetas y Reportes Integrados UniCenta",
+"text": "Trabajo diariamente con UniCenta y necesito que todo el ciclo – desde la generación de etiquetas con código de barras hasta la consulta de estadísticas – quede conectado y funcionando sin fricciones.  \nPoder subir albaranes y dar de alta artículos.\n\nPara las etiquetas quiero un diseño que incluya nombre del producto, precio, código de barras, talla y color, listo para imprimir directamente desde UniCenta sin pasos intermedios. Además, me interesa que el sistema aproveche los datos que ya existen en la base para que la impresión sea automática al dar de alta o actualizar un artículo.  \n\nEn la parte de estadísticas deseo poder consultar rápidamente ventas por día, semana y mes, identificar los productos más y menos vendidos y ver el estado de existencias, todo dentro del mismo entorno de UniCenta, sin tener que exportar a Excel ni usar herramientas externas.  \n\nEntrego acceso al servidor y la base de datos de pruebas; sólo necesito que me devuelvas el trabajo terminado y explicado para que el personal pueda replicar el proceso cuando lleguen nuevos productos o necesitemos revisar resultados. Si es necesario instalar plugins, plantillas JasperReports o ajustar scripts SQL, indícalo con claridad para mantener el sistema documentado.\nPresupuesto: 100.0-200.0 EUR\nSkills: SQL, Data Visualization, Data Analysis, Data Integration, Automation, Database Management",
+"url": "https://www.freelancer.com/projects/sql/Etiquetas-Reportes-Integrados-UniCenta",
+"author": "",
+"extra": {
+"bids": 70,
+"bid_avg": 134.78571428571428,
+"budget": "Presupuesto: 100.0-200.0 EUR",
+"budget_min": 100.0,
+"budget_max": 200.0,
+"currency": "EUR",
+"price_type": "fixed",
+"hourly_commitment": null,
+"escrow": false,
+"country": null,
+"lang": "es"
+},
+"language": "es",
+"score": 90,
+"summary": "Dueño de negocio necesita integrar generación de etiquetas y reportes avanzados en su sistema UniCenta.",
+"opener": "Hola, vi tu proyecto para integrar etiquetas y reportes en UniCenta. Tengo experiencia con SQL y bases de datos, ¿podemos conversar?",
+"location": null
+},
+"created": 1796497584,
 "attempts": 0
 }
 ],

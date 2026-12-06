@@ -1,5 +1,40 @@
 {
 "seen": [
+"freelancer:40851872",
+"freelancer:40847760",
+"freelancer:40852399",
+"freelancer:40852384",
+"freelancer:40852458",
+"freelancer:40852478",
+"freelancer:40852517",
+"freelancer:40852501",
+"freelancer:40852529",
+"freelancer:40852585",
+"freelancer:40852594",
+"freelancer:40852623",
+"freelancer:40852654",
+"freelancer:40852683",
+"freelancer:40852702",
+"freelancer:40852705",
+"freelancer:40852713",
+"freelancer:40852722",
+"freelancer:40852724",
+"freelancer:40852723",
+"facebook:1702960931411326",
+"facebook:1891176408576171",
+"facebook:1891144075246071",
+"facebook:1707603124440390",
+"facebook:1891126775247801",
+"facebook:2956821371352467",
+"facebook:1891100505250428",
+"facebook:1707558487778187",
+"facebook:1809805886738816",
+"facebook:1809797923406279",
+"facebook:1809791476740257",
+"facebook:4280155585448561",
+"facebook:4280115202119266",
+"facebook:4280108885453231",
+"facebook:1702513604789392",
 "freelancer:40851759",
 "freelancer:40852139",
 "freelancer:40852140",
@@ -7186,10 +7221,10 @@
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1796497469,
-"freelancer": 1796518893,
-"reddit": 1796518893,
-"fbgroups": 1796497438,
-"fbsearch": 1796497458
+"freelancer": 1796546540,
+"reddit": 1796546541,
+"fbgroups": 1796546443,
+"fbsearch": 1796546457
 },
 "counters": {
 "gemini:2026-10-25": 260.0,
@@ -7231,18 +7266,18 @@
 "gemini:2026-11-28": 94.0,
 "gemini:2026-11-29": 90.0,
 "gemini:2026-11-30": 63.0,
-"brightdata:records:2026-12": 169.0,
+"brightdata:records:2026-12": 190.0,
 "gemini:2026-12-01": 40.0,
 "gemini:2026-12-02": 90.0,
 "gemini:2026-12-03": 44.0,
 "gemini:2026-12-04": 54.0,
 "gemini:2026-12-05": 100.0,
-"gemini:2026-12-06": 35.0
+"gemini:2026-12-06": 54.0
 },
 "leads": [],
 "stats": {
-"leads_total": 4,
-"seen_total": 7181,
+"leads_total": 1,
+"seen_total": 7216,
 "pending_proposals": 4
 },
 "pending_proposals": [
@@ -7275,7 +7310,7 @@
 "location": "Latinoamérica"
 },
 "created": 1796381350,
-"attempts": 1
+"attempts": 2
 },
 {
 "id": "freelancer:40850749",

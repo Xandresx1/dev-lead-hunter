@@ -1,5 +1,50 @@
 {
 "seen": [
+"freelancer:40852425",
+"freelancer:40852935",
+"freelancer:40852927",
+"freelancer:40852943",
+"freelancer:40852940",
+"freelancer:40852954",
+"freelancer:40852958",
+"freelancer:40852950",
+"freelancer:40852990",
+"freelancer:40853014",
+"freelancer:40853067",
+"freelancer:40853074",
+"freelancer:40853135",
+"freelancer:40853142",
+"freelancer:40853146",
+"freelancer:40853163",
+"freelancer:40853164",
+"freelancer:40853178",
+"freelancer:40853224",
+"freelancer:40853228",
+"freelancer:40853244",
+"freelancer:40853248",
+"freelancer:40853254",
+"freelancer:40853262",
+"freelancer:40853268",
+"freelancer:40853264",
+"freelancer:40853261",
+"freelancer:40853276",
+"freelancer:40853280",
+"freelancer:40853284",
+"freelancer:40853289",
+"freelancer:40853302",
+"freelancer:40853247",
+"facebook:1708213981045971",
+"facebook:1810550123331059",
+"facebook:1708212047712831",
+"facebook:1810548006664604",
+"facebook:4281380785326041",
+"facebook:1703466071360812",
+"facebook:1891705028523309",
+"facebook:1891703105190168",
+"facebook:1810519060000832",
+"facebook:1703404168033669",
+"facebook:1810464833339588",
+"facebook:2957257514642186",
 "freelancer:40851872",
 "freelancer:40847760",
 "freelancer:40852399",
@@ -7220,10 +7265,10 @@
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
-"twitter": 1796497469,
-"freelancer": 1796546540,
-"reddit": 1796546541,
-"fbgroups": 1796546443,
+"twitter": 1796578164,
+"freelancer": 1796578318,
+"reddit": 1796578318,
+"fbgroups": 1796578155,
 "fbsearch": 1796546457
 },
 "counters": {
@@ -7266,52 +7311,21 @@
 "gemini:2026-11-28": 94.0,
 "gemini:2026-11-29": 90.0,
 "gemini:2026-11-30": 63.0,
-"brightdata:records:2026-12": 190.0,
+"brightdata:records:2026-12": 208.0,
 "gemini:2026-12-01": 40.0,
 "gemini:2026-12-02": 90.0,
 "gemini:2026-12-03": 44.0,
 "gemini:2026-12-04": 54.0,
 "gemini:2026-12-05": 100.0,
-"gemini:2026-12-06": 54.0
+"gemini:2026-12-06": 87.0
 },
 "leads": [],
 "stats": {
-"leads_total": 1,
-"seen_total": 7216,
-"pending_proposals": 4
+"leads_total": 6,
+"seen_total": 7261,
+"pending_proposals": 3
 },
 "pending_proposals": [
-{
-"id": "freelancer:40850137",
-"payload": {
-"id": "freelancer:40850137",
-"source": "freelancer",
-"title": "Personalización GoRide y Despliegue VPS",
-"text": "Se busca un desarrollador Fullstack con experiencia en plataformas de transporte y administración de servidores para personalizar, realizar rebranding y modificar la lógica de un script comercial ya adquirido. El proyecto operará en Latinoamérica, específicamente en mercados emergentes, por lo que se requiere optimizar la infraestructura para asegurar una alta eficiencia y rendimiento.\n\nAlcance del Trabajo:\n\nCódigo Base: El cliente proveerá el código fuente completo (aplicaciones para Pasajero y Conductor, y Panel de Administración) a través de un repositorio privado en GitHub.\nMapas (OSM): Se requiere la configuración de OpenStreetMap y el motor Photon en un VPS Linux propio. El trazado de rutas de punto A a punto B se implementará mediante una unión visual geométrica simplificada.\nRebranding Completo: Se deberá realizar un cambio integral de nombres, textos, esquemas de colores y logotipos para alinear el script con la identidad de marca del cliente. Todos los recursos gráficos y la identidad de marca se proporcionarán al inicio del proyecto, y todo el contenido deberá estar en Español.\nLógica de Negocio: Se implementarán tarifas dinámicas variables según la ocupación, campos específicos para la gestión de carga ligera, cobros de comisión fija que serán editables desde el panel de administración, y un módulo automatizado para la aplicación de penalizaciones y bloqueos temporales.\nPagos: Se integrará una pasarela de pago local utilizando APIs de Código QR para facilitar la recarga de billeteras de los conductores.\nDespliegue: El proyecto culminará con la publicación de las aplicaciones en Google Play Store (en entorno de producción) y la optimización final de la infraestructura en el VPS Linux.\n\nRequisitos del Freelancer:\n\nExperiencia comprobable en la edición y despliegue de scripts de transporte, preferiblemente aquellos basados en clones de CodeCanyon.\nConocimiento avanzado en administración de servidores Linux, gestión de bases de datos, OpenStreetMap y Photon.\nManejo experto de control de versiones, específicamente en entornos de GitHub privado.\nNota: Los detalles específicos del mercado, las APIs de pago a integrar y los diseños finales se compartirán de forma privada una vez que se haya formalizado la contratación.El script que tengo comprado es GoRide\nPresupuesto: 15.0-25.0 USD\nSkills: PHP, Python, Android, Web Development, iOS Development, Payment Gateway Integration",
-"url": "https://www.freelancer.com/projects/full-stack-development/Personalizaci-GoRide-Despliegue-VPS",
-"author": "",
-"extra": {
-"bids": 111,
-"bid_avg": 19.34234234234234,
-"budget": "Presupuesto: 15.0-25.0 USD",
-"budget_min": 15.0,
-"budget_max": 25.0,
-"currency": "USD",
-"price_type": "hourly",
-"hourly_commitment": "40 h/week",
-"escrow": false,
-"country": null,
-"lang": "es"
-},
-"language": "es",
-"score": 90,
-"summary": "Una empresa busca un desarrollador Fullstack para personalizar un script de transporte, hacer rebranding, configurar mapas OSM y pasarela de pagos.",
-"opener": "Hola, vi tu proyecto para personalizar GoRide y desplegar en VPS. Tengo experiencia en Fullstack, integracion de pasarelas y mapas OSM. Me gustaria conversar.",
-"location": "Latinoamérica"
-},
-"created": 1796381350,
-"attempts": 2
-},
 {
 "id": "freelancer:40850749",
 "payload": {
@@ -7341,7 +7355,7 @@
 "location": null
 },
 "created": 1796413047,
-"attempts": 0
+"attempts": 1
 },
 {
 "id": "freelancer:40850602",

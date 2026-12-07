@@ -1,5 +1,36 @@
 {
 "seen": [
+"freelancer:40853655",
+"freelancer:40853661",
+"freelancer:40853673",
+"freelancer:40853693",
+"freelancer:40853707",
+"freelancer:40853724",
+"freelancer:40853726",
+"freelancer:40853732",
+"freelancer:40853735",
+"freelancer:40853743",
+"freelancer:40853747",
+"freelancer:40853750",
+"freelancer:40848710",
+"freelancer:40853810",
+"freelancer:40853824",
+"freelancer:40853848",
+"freelancer:40853869",
+"freelancer:40853877",
+"freelancer:40853898",
+"freelancer:40853905",
+"freelancer:40853868",
+"freelancer:40853914",
+"freelancer:40853904",
+"freelancer:40853930",
+"freelancer:40853929",
+"freelancer:40853934",
+"freelancer:40853935",
+"freelancer:40853943",
+"freelancer:40853936",
+"freelancer:40853945",
+"freelancer:40853944",
 "freelancer:40852918",
 "freelancer:40853309",
 "freelancer:40853337",
@@ -7328,8 +7359,8 @@
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1796578164,
-"freelancer": 1796600613,
-"reddit": 1796600614,
+"freelancer": 1796618234,
+"reddit": 1796618235,
 "fbgroups": 1796600422,
 "fbsearch": 1796600437
 },
@@ -7379,12 +7410,13 @@
 "gemini:2026-12-03": 44.0,
 "gemini:2026-12-04": 54.0,
 "gemini:2026-12-05": 100.0,
-"gemini:2026-12-06": 127.0
+"gemini:2026-12-06": 127.0,
+"gemini:2026-12-07": 28.0
 },
 "leads": [],
 "stats": {
-"leads_total": 8,
-"seen_total": 7323,
+"leads_total": 5,
+"seen_total": 7354,
 "pending_proposals": 1
 },
 "pending_proposals": [
@@ -7417,7 +7449,7 @@
 "location": null
 },
 "created": 1796497584,
-"attempts": 1
+"attempts": 2
 }
 ],
 "meta": {}

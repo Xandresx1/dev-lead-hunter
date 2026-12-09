@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Complete Rideshare Booking &amp; Stripe Payments</title>
+<style>
+:root{--c:#1e88e5;}
+*{box-sizing:border-box}body{margin:0;background:#0f141b;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Inter,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+.src{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:4px 10px}
+h1{color:var(--c);font-size:22px;line-height:1.25;margin:12px 0 6px}
+.meta{color:#94a3b8;font-size:13px;margin-bottom:14px}
+.card{background:#161d27;border:1px solid #243041;border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:#0f141b;border:1px solid #243041;border-radius:12px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--c)}.kpi span{font-size:12px;color:#94a3b8}
+.content{font-weight:700;white-space:pre-wrap;word-wrap:break-word}
+.proposal{white-space:pre-wrap;word-wrap:break-word;font-weight:600}
+.muted{color:#94a3b8;font-size:13px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;background:var(--c);color:#fff;margin-top:10px}
+.btn.alt{background:#243041;color:#e6edf3}
+.btn:active{transform:scale(.99)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#22c55e;color:#06130a;font-weight:700;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+a{color:var(--c)}
+</style></head><body><div class="wrap">
+<span class="src">🔵 Freelancer &middot; Lead 95/100</span>
+<h1>Complete Rideshare Booking &amp; Stripe Payments</h1>
+<div class="meta">Dueño de transporte en Clarksville, Tennessee, busca freelancer para terminar el sistema de reservas y pagos con Stripe en su web. &middot; 📍 Clarksville, Tennessee, USA</div>
+<div class="card"><h2>Mensaje sugerido para abrir</h2><div class="proposal">Hi! I saw your post about finishing the RYDORA Rideshare booking system and integrating Stripe. I have solid experience with booking flows and API integrations, and I can help you test and launch this securely.</div><button class="btn" onclick="copyOpener()">📋 Copiar mensaje</button></div>
+<div class="card"><h2>Publicación original</h2><div class="content">Complete Rideshare Booking &amp; Stripe Payments
+I need a freelancer to finish the booking system for RYDORA Rideshare, my one-vehicle transportation business in Clarksville, Tennessee. Keep my existing website, domain, and branding at rydorarideshare.cc. Review the existing booking code and my previous freelancer’s work first.
+
+Customers should be able to enter a pickup and destination, see the full fare, choose an available time, and pay in full online through my RYDORA RIDESHARE Stripe account. Use actual road mileage for all trips, including Nashville Airport (BNA), with a higher weekend per-mile rate. I’ll provide the rates. Keep the paid fare fixed and send trips the system can’t price to a quote request without taking payment.
+
+Use one Central Time calendar for advance bookings, with up to three passengers per ride. Include existing confirmed reservations and account for the drive between rides. Hold the slot during checkout, block conflicting payments, and release unpaid holds only when the original checkout can no longer accept payment. After Stripe verifies payment, add the ride to my calendar and send the customer a confirmation, receipt, and reminder. Standard rides should go straight to checkout without invoices or separate payment links.
+
+Build this in staging and show me four mobile tests: successful payment, declined payment, expired checkout, and two customers trying to book conflicting trips at the same time. Wait for my approval before publishing or enabling live payments.
+
+When you bid, please include an example of similar Stripe work, your timeline, your total price and ongoing fees, and the access you’ll need through secure invitations. Also explain how you’d prevent a second customer from paying for a 10:10 a.m. pickup when the first ride ends at 10:00 a.m. and the next pickup is 30 minutes away.
+Presupuesto: 10.0-30.0 USD
+Skills: PHP, Website Design, Graphic Design, HTML, Stripe, Web Development</div>
+<a class="btn alt" href="https://www.freelancer.com/projects/stripe/Complete-Rideshare-Booking-Stripe" target="_blank" rel="noopener">Abrir publicación en Freelancer</a></div>
+<div class="muted">Generado 2026-12-08 21:20 &middot; Dev Lead Hunter</div>
+<div class="toast" id="toast">Copiado</div>
+<textarea id="clip" style="position:fixed;left:-9999px;top:0"></textarea>
+<script>
+const DATA={"proposal": "", "opener": "Hi! I saw your post about finishing the RYDORA Rideshare booking system and integrating Stripe. I have solid experience with booking flows and API integrations, and I can help you test and launch this securely.", "question": ""};
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),1600);}
+async function copyText(t,label){try{await navigator.clipboard.writeText(t);toast(label||'Copiado');}catch(e){const ta=document.getElementById('clip');ta.value=t;ta.select();document.execCommand('copy');toast(label||'Copiado');}}
+function copyProposal(){copyText(DATA.proposal,'Propuesta copiada');}
+function copyOpener(){copyText(DATA.opener,'Mensaje copiado');}
+function copyAll(){copyText(DATA.proposal+"\n\n"+(DATA.question?('Pregunta: '+DATA.question):''),'Todo copiado');}
+</script></div></body></html>

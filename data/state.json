@@ -1,5 +1,48 @@
 {
 "seen": [
+"freelancer:40860204",
+"freelancer:40861445",
+"freelancer:40861447",
+"freelancer:40861440",
+"freelancer:40861439",
+"freelancer:40861428",
+"freelancer:40861417",
+"freelancer:40861416",
+"freelancer:40861350",
+"freelancer:40861332",
+"freelancer:40861309",
+"freelancer:40861313",
+"freelancer:40861212",
+"freelancer:40861199",
+"freelancer:40861164",
+"freelancer:40861102",
+"freelancer:40860996",
+"freelancer:40860955",
+"freelancer:40860768",
+"freelancer:40860766",
+"freelancer:40860694",
+"freelancer:40861457",
+"freelancer:40861461",
+"freelancer:40861473",
+"freelancer:40861478",
+"freelancer:40861479",
+"freelancer:40861485",
+"freelancer:40861489",
+"freelancer:40861488",
+"facebook:1815401072845964",
+"facebook:4288436727953780",
+"facebook:4288348477962605",
+"facebook:1708287424212010",
+"facebook:2962646080769996",
+"facebook:4288202424643877",
+"facebook:1713522017181834",
+"facebook:1713516523849050",
+"facebook:1713514363849266",
+"facebook:1896924134668065",
+"facebook:1896924078001404",
+"facebook:1713506110516758",
+"facebook:1896920791335066",
+"facebook:1815434599509278",
 "freelancer:40859585",
 "freelancer:40859644",
 "freelancer:40859895",
@@ -7751,10 +7794,10 @@
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1796937568,
-"freelancer": 1796937771,
-"reddit": 1796937771,
-"fbgroups": 1796937519,
-"fbsearch": 1796937537
+"freelancer": 1796986921,
+"reddit": 1796986921,
+"fbgroups": 1796986829,
+"fbsearch": 1796986872
 },
 "counters": {
 "gemini:2026-10-25": 260.0,
@@ -7796,7 +7839,7 @@
 "gemini:2026-11-28": 94.0,
 "gemini:2026-11-29": 90.0,
 "gemini:2026-11-30": 63.0,
-"brightdata:records:2026-12": 372.0,
+"brightdata:records:2026-12": 390.0,
 "gemini:2026-12-01": 40.0,
 "gemini:2026-12-02": 90.0,
 "gemini:2026-12-03": 44.0,
@@ -7806,13 +7849,14 @@
 "gemini:2026-12-07": 60.0,
 "gemini:2026-12-08": 36.0,
 "gemini:2026-12-09": 52.0,
-"gemini:2026-12-10": 72.0
+"gemini:2026-12-10": 72.0,
+"gemini:2026-12-11": 8.0
 },
 "leads": [],
 "stats": {
-"leads_total": 7,
-"seen_total": 7746,
-"pending_proposals": 2
+"leads_total": 6,
+"seen_total": 7789,
+"pending_proposals": 3
 },
 "pending_proposals": [
 {
@@ -7844,7 +7888,7 @@
 "location": null
 },
 "created": 1796828817,
-"attempts": 2
+"attempts": 3
 },
 {
 "id": "freelancer:40859220",
@@ -7875,6 +7919,37 @@
 "location": null
 },
 "created": 1796880768,
+"attempts": 0
+},
+{
+"id": "freelancer:40860766",
+"payload": {
+"id": "freelancer:40860766",
+"source": "freelancer",
+"title": "Orientación para configurar tienda online",
+"text": "Necesito orientación para configurar productos, pagos o pedidos en una página web o tienda en línea existente. Quiero entender qué pasos debo seguir y cómo realizar correctamente la configuración según las necesidades de mi tienda.\nPresupuesto: 250.0-750.0 USD\nSkills: PHP, Website Design, eCommerce, HTML, Shopify, WooCommerce",
+"url": "https://www.freelancer.com/projects/website-development/Orientaci-para-configurar-tienda-online",
+"author": "",
+"extra": {
+"bids": 160,
+"bid_avg": 351.3625,
+"budget": "Presupuesto: 250.0-750.0 USD",
+"budget_min": 250.0,
+"budget_max": 750.0,
+"currency": "USD",
+"price_type": "fixed",
+"hourly_commitment": null,
+"escrow": false,
+"country": null,
+"lang": "es"
+},
+"language": "?",
+"score": 100,
+"summary": "(Sin IA) Coincidencia por palabras clave: \\bpresupuesto\\b.*\\b(sistema|app|aplicaci",
+"opener": "",
+"location": null
+},
+"created": 1796986920,
 "attempts": 0
 }
 ],

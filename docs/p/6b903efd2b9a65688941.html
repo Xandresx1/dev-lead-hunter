@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>DevOps High Availability Multi-Region Setup</title>
+<style>
+:root{--c:#1e88e5;}
+*{box-sizing:border-box}body{margin:0;background:#0f141b;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Inter,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+.src{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:4px 10px}
+h1{color:var(--c);font-size:22px;line-height:1.25;margin:12px 0 6px}
+.meta{color:#94a3b8;font-size:13px;margin-bottom:14px}
+.card{background:#161d27;border:1px solid #243041;border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:#0f141b;border:1px solid #243041;border-radius:12px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--c)}.kpi span{font-size:12px;color:#94a3b8}
+.content{font-weight:700;white-space:pre-wrap;word-wrap:break-word}
+.proposal{white-space:pre-wrap;word-wrap:break-word;font-weight:600}
+.muted{color:#94a3b8;font-size:13px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;background:var(--c);color:#fff;margin-top:10px}
+.btn.alt{background:#243041;color:#e6edf3}
+.btn:active{transform:scale(.99)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#22c55e;color:#06130a;font-weight:700;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+a{color:var(--c)}
+</style></head><body><div class="wrap">
+<span class="src">🔵 Freelancer &middot; Lead 90/100</span>
+<h1>DevOps High Availability Multi-Region Setup</h1>
+<div class="meta">Empresa necesita un DevOps Engineer freelance para configurar infraestructura de alta disponibilidad multi-región con 2 VPS, replicación de base de datos y failover.</div>
+<div class="card"><h2>Mensaje sugerido para abrir</h2><div class="proposal">Hola, vi su proyecto de infraestructura High Availability Multi-Region y tengo amplia experiencia configurando arquitecturas con 2 VPS, replicación en tiempo real y failover con Cloudflare. ¿Podemos conversarlo?</div><button class="btn" onclick="copyOpener()">📋 Copiar mensaje</button></div>
+<div class="card"><h2>Publicación original</h2><div class="content">DevOps High Availability Multi-Region Setup
+Setup Infrastruktur Server High Availability (Active-Passive Multi-Region)
+
+Gambaran Umum:
+Kami membutuhkan jasa DevOps Engineer untuk membangun infrastruktur produksi menggunakan 2 VPS identik di dua region berbeda (Primary &amp; Replica/Standby) dengan replikasi database real-time serta sistem backup berlapis.
+
+Poin Pekerjaan (Scope of Work):
+
+Setup &amp; Hardening 2 VPS Identik (Multi-Region)
+
+Instalasi OS, web server (Nginx), runtime aplikasi, serta konfigurasi environment yang identik di Server 1 (Primary) dan Server 2 (Replica).
+
+Pengamanan dasar server (SSH Key, Firewall/UFW, Fail2ban) dan penyamaan proses deployment kode di kedua server.
+
+Konfigurasi Database Replication (Real-Time)
+
+Mengatur Streaming Replication (Master-Slave / Primary-Replica) pada database (PostgreSQL / MySQL — sesuaikan dengan stack Anda) antar-region dengan latensi sinkronisasi minimal.
+
+Memastikan server replika berjalan dalam mode read-only dan siap dipromosikan menjadi master sewaktu-waktu.
+
+Routing &amp; Mekanisme Failover (Cloudflare)
+
+Menghubungkan domain/API ke server utama melalui Cloudflare, dengan API server replika dalam kondisi standby.
+
+Menyiapkan skrip/prosedur pengalihan traffic (failover) ke server replika jika server utama mengalami down, termasuk mitigasi risiko split-brain.
+
+Otomasi Backup Berlapis (Disaster Recovery)
+
+Membuat skrip otomatis (cronjob) untuk melakukan database dump rutin dari server utama maupun replika, lalu mengunggahnya ke object storage eksternal (Cloudflare R2 / Amazon S3).
+
+Mengatur jadwal snapshot VPS berkala pada penyedia cloud.
+
+Dokumentasi &amp; Simulasi Uji Coba (Wajib)
+
+Menyusun dokumentasi tertulis (runbook/SOP) langkah demi langkah cara melakukan failover dan restore data dari backup.
+
+Melakukan 1x sesi simulasi langsung (mematikan server utama) untuk memastikan proses failover ke server cadangan berjalan mulus tanpa kehilangan data.
+Presupuesto: 250.0-750.0 USD
+Skills: System Admin, Linux, Apache, MySQL, Database Administration, PostgreSQL</div>
+<a class="btn alt" href="https://www.freelancer.com/projects/devops/DevOps-High-Availability-Multi-Region" target="_blank" rel="noopener">Abrir publicación en Freelancer</a></div>
+<div class="muted">Generado 2026-12-15 22:59 &middot; Dev Lead Hunter</div>
+<div class="toast" id="toast">Copiado</div>
+<textarea id="clip" style="position:fixed;left:-9999px;top:0"></textarea>
+<script>
+const DATA={"proposal": "", "opener": "Hola, vi su proyecto de infraestructura High Availability Multi-Region y tengo amplia experiencia configurando arquitecturas con 2 VPS, replicación en tiempo real y failover con Cloudflare. ¿Podemos conversarlo?", "question": ""};
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),1600);}
+async function copyText(t,label){try{await navigator.clipboard.writeText(t);toast(label||'Copiado');}catch(e){const ta=document.getElementById('clip');ta.value=t;ta.select();document.execCommand('copy');toast(label||'Copiado');}}
+function copyProposal(){copyText(DATA.proposal,'Propuesta copiada');}
+function copyOpener(){copyText(DATA.opener,'Mensaje copiado');}
+function copyAll(){copyText(DATA.proposal+"\n\n"+(DATA.question?('Pregunta: '+DATA.question):''),'Todo copiado');}
+</script></div></body></html>

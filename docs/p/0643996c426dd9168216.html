@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>KiCad PCB Revisions and JLCPCB Files</title>
+<style>
+:root{--c:#1e88e5;}
+*{box-sizing:border-box}body{margin:0;background:#0f141b;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Inter,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+.src{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:4px 10px}
+h1{color:var(--c);font-size:22px;line-height:1.25;margin:12px 0 6px}
+.meta{color:#94a3b8;font-size:13px;margin-bottom:14px}
+.card{background:#161d27;border:1px solid #243041;border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:#0f141b;border:1px solid #243041;border-radius:12px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--c)}.kpi span{font-size:12px;color:#94a3b8}
+.content{font-weight:700;white-space:pre-wrap;word-wrap:break-word}
+.proposal{white-space:pre-wrap;word-wrap:break-word;font-weight:600}
+.muted{color:#94a3b8;font-size:13px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;background:var(--c);color:#fff;margin-top:10px}
+.btn.alt{background:#243041;color:#e6edf3}
+.btn:active{transform:scale(.99)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#22c55e;color:#06130a;font-weight:700;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+a{color:var(--c)}
+</style></head><body><div class="wrap">
+<span class="src">🔵 Freelancer &middot; Lead 100/100</span>
+<h1>KiCad PCB Revisions and JLCPCB Files</h1>
+<div class="meta">(Sin IA) Coincidencia por palabras clave: \b(budget|quote|estimate)\b.*\b(app|webs</div>
+
+<div class="card"><h2>Publicación original</h2><div class="content">KiCad PCB Revisions and JLCPCB Files
+Make only the changes listed below in two existing KiCad projects. The selected freelancer will receive the design files (schematics, PCB layouts and libraries).
+
+Scope of work
+1. Replace the wrong part at position Y1
+- Y1 is fitted with an active oscillator (LCSC C2901601, SCTF SX2M25.000M20F30TNN) instead of a passive crystal. As a result, the W5500 Ethernet controller gets no clock and Ethernet does not work.
+- Replace it with a passive 25 MHz crystal: 2520 package, 4 pads (pads 1 and 3 crystal, pads 2 and 4 GND).
+- The crystal must meet the W5500 datasheet: ±30 ppm, C0 max 7 pF, drive level rating of at least 59 µW.
+- Its load capacitance must suit the existing 18 pF capacitors (C23/C24), or the capacitors must be recalculated.
+- The selected part must be in stock at JLCPCB.
+
+2. Fix the pin mapping of the STS RGB LED
+- The symbol, footprint and ESP32 pin mapping of the RGB LED at position STS (LCSC C965840) do not match.
+- Check the common anode/cathode configuration and the R, G and B pins against the datasheet, then correct the schematic and PCB.
+
+3. Replace the USB Type-C port with a vertical version
+- The current Type-C connector is a horizontal (right-angle) type. Replace it with a vertical-mount USB 2.0 Type-C connector.
+- Keep the CC resistors, the D+/D− differential pair routing and the impedance rules.
+- The connector must be available for JLCPCB assembly.
+
+4. Replace the power input with a pluggable terminal block
+- The power input is currently a PCB-mounted screw terminal.
+- Replace it with a 2-pin pluggable terminal block: the cable is screwed into a female plug, and the plug fits into a male header on the board.
+- Current and voltage ratings must be sufficient for the 24 V input.
+- Give part numbers for both the board header and the mating plug.
+
+5. ERC/DRC and design-level functional review
+- ERC and DRC must pass with zero errors, including the existing board outline (Edge.Cuts) errors.
+- Check schematic-to-PCB parity.
+- Review the changed circuits against their datasheets: crystal circuit, LED pins, USB and power input.
+- No physical testing is expected.
+
+6. Create the JLCPCB orders
+- Generate Gerber, BOM and CPL files.
+- In the JLCPCB preview, check every part&#x27;s rotation and pin-1 orientation in the CPL.
+- Create the orders as drafts in the client&#x27;s JLCPCB account. Final approval and payment remain with the client.
+
+7. Deliver the files
+- Deliver each project as a clean KiCad project folder: schematic, PCB, project file and project-embedded libraries.
+- The folder must have no broken or missing library links.
+- Put the manufacturing files (Gerber, BOM, CPL) and a short change log in a separate folder.
+
+Out of scope
+Make no changes beyond the list above: no re-layout, no added features, no change to board size or layer count. If you find another change necessary, get approval before making it.
+
+Requirements
+- Experience with multi-layer boards in KiCad (version 8 or later preferred)
+- Exper</div>
+<a class="btn alt" href="https://www.freelancer.com/projects/kicad/KiCad-PCB-Revisions-JLCPCB-Files" target="_blank" rel="noopener">Abrir publicación en Freelancer</a></div>
+<div class="muted">Generado 2026-12-17 10:54 &middot; Dev Lead Hunter</div>
+<div class="toast" id="toast">Copiado</div>
+<textarea id="clip" style="position:fixed;left:-9999px;top:0"></textarea>
+<script>
+const DATA={"proposal": "", "opener": "", "question": ""};
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),1600);}
+async function copyText(t,label){try{await navigator.clipboard.writeText(t);toast(label||'Copiado');}catch(e){const ta=document.getElementById('clip');ta.value=t;ta.select();document.execCommand('copy');toast(label||'Copiado');}}
+function copyProposal(){copyText(DATA.proposal,'Propuesta copiada');}
+function copyOpener(){copyText(DATA.opener,'Mensaje copiado');}
+function copyAll(){copyText(DATA.proposal+"\n\n"+(DATA.question?('Pregunta: '+DATA.question):''),'Todo copiado');}
+</script></div></body></html>

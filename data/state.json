@@ -1,5 +1,28 @@
 {
 "seen": [
+"freelancer:40871504",
+"freelancer:40871694",
+"freelancer:40871705",
+"freelancer:40872612",
+"freelancer:40872626",
+"freelancer:40872642",
+"freelancer:40872643",
+"freelancer:40872644",
+"freelancer:40872682",
+"freelancer:40872654",
+"freelancer:40872693",
+"freelancer:40872575",
+"freelancer:40872583",
+"freelancer:40872721",
+"freelancer:40872714",
+"freelancer:40872671",
+"freelancer:40868928",
+"freelancer:40872723",
+"freelancer:40872724",
+"freelancer:40872726",
+"freelancer:40872731",
+"freelancer:40872727",
+"freelancer:40872728",
 "freelancer:40872321",
 "freelancer:40872384",
 "freelancer:40872390",
@@ -7976,37 +7999,14 @@
 "freelancer:40788158",
 "freelancer:40788188",
 "freelancer:40788202",
-"freelancer:40788208",
-"freelancer:40788212",
-"freelancer:40788227",
-"freelancer:40788234",
-"freelancer:40787993",
-"freelancer:40784362",
-"freelancer:40788252",
-"freelancer:40788255",
-"freelancer:40788258",
-"freelancer:40788270",
-"freelancer:40788277",
-"freelancer:40788290",
-"freelancer:40788281",
-"freelancer:40788279",
-"freelancer:40788302",
-"freelancer:40788303",
-"freelancer:40788297",
-"freelancer:40788309",
-"freelancer:40788308",
-"freelancer:40788312",
-"freelancer:40787909",
-"freelancer:40788314",
-"freelancer:40788316",
-"freelancer:40788320"
+"freelancer:40788208"
 ],
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1797522883,
-"freelancer": 1797551082,
-"reddit": 1797551082,
+"freelancer": 1797561917,
+"reddit": 1797561917,
 "fbgroups": 1797550962,
 "fbsearch": 1797522868
 },
@@ -8067,12 +8067,13 @@
 "gemini:2026-12-14": 43.0,
 "gemini:2026-12-15": 31.0,
 "gemini:2026-12-16": 83.0,
-"gemini:2026-12-17": 104.0
+"gemini:2026-12-17": 104.0,
+"gemini:2026-12-18": 19.0
 },
 "leads": [],
 "stats": {
-"leads_total": 3,
-"seen_total": 8049,
+"leads_total": 1,
+"seen_total": 8023,
 "pending_proposals": 4
 },
 "pending_proposals": [
@@ -8105,7 +8106,7 @@
 "location": "Bogota, Colombia"
 },
 "created": 1797393534,
-"attempts": 7
+"attempts": 8
 },
 {
 "id": "freelancer:40870097",

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Product Research and Data Collection Automation for Naver Shopping</title>
+<style>
+:root{--c:#1e88e5;}
+*{box-sizing:border-box}body{margin:0;background:#0f141b;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Inter,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+.src{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:4px 10px}
+h1{color:var(--c);font-size:22px;line-height:1.25;margin:12px 0 6px}
+.meta{color:#94a3b8;font-size:13px;margin-bottom:14px}
+.card{background:#161d27;border:1px solid #243041;border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:#0f141b;border:1px solid #243041;border-radius:12px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--c)}.kpi span{font-size:12px;color:#94a3b8}
+.content{font-weight:700;white-space:pre-wrap;word-wrap:break-word}
+.proposal{white-space:pre-wrap;word-wrap:break-word;font-weight:600}
+.muted{color:#94a3b8;font-size:13px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;background:var(--c);color:#fff;margin-top:10px}
+.btn.alt{background:#243041;color:#e6edf3}
+.btn:active{transform:scale(.99)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#22c55e;color:#06130a;font-weight:700;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+a{color:var(--c)}
+</style></head><body><div class="wrap">
+<span class="src">🔵 Freelancer &middot; Lead 90/100</span>
+<h1>Product Research and Data Collection Automation for Naver Shopping</h1>
+<div class="meta">Una empresa busca un freelancer para construir una herramienta de automatización de búsqueda y recolección de datos en Naver Shopping con exportación a Excel y envío por correo.</div>
+<div class="card"><h2>Mensaje sugerido para abrir</h2><div class="proposal">Hi, I saw your project for building the Naver Shopping data collection automation tool. I have strong experience in web scraping and automation, and I&#x27;d love to help you build this.</div><button class="btn" onclick="copyOpener()">📋 Copiar mensaje</button></div>
+<div class="card"><h2>Publicación original</h2><div class="content">Product Research and Data Collection Automation for Naver Shopping
+Build a reusable tool that searches keywords with the overseas direct purchase filter on Naver Shopping, collects Naver Smart Store product data into Excel and UTF-8 TSV files, and emails results twice a week. The first year is budgeted at $800 USD, with the option to continue the service in later years based on quality of work.
+
+Job Title: Product Research &amp; Data Collection Automation Expert
+1. Overview
+We are looking for a freelancer to build a reusable data collection and research tool for Naver Shopping (shopping.naver.com) and Naver Smart Store (smartstore.naver.com) to identify promising overseas direct purchase (해외직구) products from sellers. The tool must process multiple keywords, export structured data to Excel (.xlsx) and UTF-8 TSV, and deliver results via email on a twice-weekly schedule (8 runs per month). When providing keywords, the freelancer must also state the deliverable link (SKU) count per email for each keyword.
+
+2. Target Workflow &amp; Delivery Cadence
+Keyword Search &amp; Filtering: Search keywords with the overseas direct purchase (해외직구) filter on page 1, deduplicate stores, keep only Naver Smart Stores, and exclude brand stores, external malls, and ads.
+
+Store Profiling: Collect store name, ID, URL, total product count, and store type.
+
+Reference Product (R): Retrieve the store catalog, sort by Newest (최신등록순), and pick the first regular product as the Reference Product.
+
+Popularity Comparison: Sort by Popularity (인기도순), get the top 10 products, match product IDs against R, and output items based on R&#x27;s rank:
+
+Rank 1: R only | Rank 2: Ranks 1–2 | Rank 3: Ranks 1–3 | Rank 5: Ranks 1–5 | Rank 10: Ranks 1–10 | Outside Top 10: Top 10 + R | Insufficient data: Mark unverified/incomplete (sales sort fallback allowed if clearly labeled). Do not confuse store popularity with search rank, review count, or third-party scores.
+
+Scheduled Execution &amp; Email Delivery: Run twice a week (8 times per month), automatically send the resulting files via email, and include the per-email deliverable link (SKU) count alongside each keyword.
+
+3. Required Output (12 Fields + Per-Keyword SKU Count)
+Export to .xlsx and UTF-8 .tsv with clickable links, proper Korean encoding, automated email delivery, and per-keyword deliverable link (SKU) counts per email:
+
+Store Name (Korean) | 2. Product Type (Reference Product or Higher-Ranked Product) | 3. Popularity Rank | 4. Product Name | 5. Selling Price (KRW) | 6. Shipping Fee (KRW) | 7. Review Count | 8. Purchase Count | 9. Registration Date | 10. Rating | 11. Product URL | 12. Remarks (mark missing/unavailable data explicitly; never fabricate).
+
+4. Technical &amp; Scale Requirements
+Multi-keyword input (with per-keyword link/SKU count reporting per email), auto-deduplication, progress tracking, logging, error handling, clean reusable code, and email delivery automation (e.g., SMTP/API).
+
+Windows 10/11 compatibility; supports stores with 30,000–50,000 p</div>
+<a class="btn alt" href="https://www.freelancer.com/projects/data-collection/Product-Research-Data-Collection" target="_blank" rel="noopener">Abrir publicación en Freelancer</a></div>
+<div class="muted">Generado 2026-12-18 10:54 &middot; Dev Lead Hunter</div>
+<div class="toast" id="toast">Copiado</div>
+<textarea id="clip" style="position:fixed;left:-9999px;top:0"></textarea>
+<script>
+const DATA={"proposal": "", "opener": "Hi, I saw your project for building the Naver Shopping data collection automation tool. I have strong experience in web scraping and automation, and I'd love to help you build this.", "question": ""};
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),1600);}
+async function copyText(t,label){try{await navigator.clipboard.writeText(t);toast(label||'Copiado');}catch(e){const ta=document.getElementById('clip');ta.value=t;ta.select();document.execCommand('copy');toast(label||'Copiado');}}
+function copyProposal(){copyText(DATA.proposal,'Propuesta copiada');}
+function copyOpener(){copyText(DATA.opener,'Mensaje copiado');}
+function copyAll(){copyText(DATA.proposal+"\n\n"+(DATA.question?('Pregunta: '+DATA.question):''),'Todo copiado');}
+</script></div></body></html>

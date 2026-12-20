@@ -1,5 +1,29 @@
 {
 "seen": [
+"freelancer:40875311",
+"freelancer:40874885",
+"freelancer:40875511",
+"freelancer:40875517",
+"freelancer:40875525",
+"freelancer:40875548",
+"freelancer:40875544",
+"freelancer:40875556",
+"freelancer:40875574",
+"freelancer:40875567",
+"freelancer:40875582",
+"freelancer:40875579",
+"freelancer:40875589",
+"freelancer:40875590",
+"freelancer:40875592",
+"freelancer:40875595",
+"freelancer:40875598",
+"freelancer:40875597",
+"freelancer:40875596",
+"freelancer:40875600",
+"freelancer:40875602",
+"freelancer:40875605",
+"freelancer:40875610",
+"freelancer:40875609",
 "freelancer:40875371",
 "freelancer:40875354",
 "freelancer:40875116",
@@ -7975,38 +7999,14 @@
 "freelancer:40791385",
 "freelancer:40791172",
 "facebook:39733486289627928",
-"facebook:1099755256004712",
-"facebook:1121068604115645",
-"facebook:2508692496543056",
-"facebook:1482445927114042",
-"facebook:122133402044823281",
-"facebook:2640471833060097",
-"facebook:1075141812249699",
-"facebook:122199646508905163",
-"facebook:2710834792692883",
-"facebook:4837172926502246",
-"facebook:122128602441470388",
-"facebook:3275860736095045",
-"facebook:122152939137078597",
-"facebook:39642965791985577",
-"facebook:3589187151233029",
-"facebook:29855244784063809",
-"facebook:3589072911244453",
-"facebook:2507947439950895",
-"facebook:2417854272388298",
-"facebook:1791776316286912",
-"facebook:2591591744598414",
-"facebook:39653604854255004",
-"facebook:1463653279282463",
-"facebook:1770248854027853",
-"facebook:1666391638561539"
+"facebook:1099755256004712"
 ],
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1797718400,
-"freelancer": 1797718518,
-"reddit": 1797718518,
+"freelancer": 1797728595,
+"reddit": 1797728595,
 "fbgroups": 1797707363,
 "fbsearch": 1797692980
 },
@@ -8069,12 +8069,13 @@
 "gemini:2026-12-16": 83.0,
 "gemini:2026-12-17": 104.0,
 "gemini:2026-12-18": 125.0,
-"gemini:2026-12-19": 111.0
+"gemini:2026-12-19": 111.0,
+"gemini:2026-12-20": 19.0
 },
 "leads": [],
 "stats": {
 "leads_total": 1,
-"seen_total": 8030,
+"seen_total": 8024,
 "pending_proposals": 1
 },
 "pending_proposals": [
@@ -8107,7 +8108,7 @@
 "location": null
 },
 "created": 1797707471,
-"attempts": 1
+"attempts": 2
 }
 ],
 "meta": {}

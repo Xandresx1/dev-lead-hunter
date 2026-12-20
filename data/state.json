@@ -1,5 +1,28 @@
 {
 "seen": [
+"freelancer:40876284",
+"freelancer:40876318",
+"freelancer:40876376",
+"freelancer:40876382",
+"freelancer:40876444",
+"freelancer:40876447",
+"freelancer:40876466",
+"freelancer:40876505",
+"freelancer:40876517",
+"freelancer:40847354",
+"freelancer:40876540",
+"freelancer:40876534",
+"freelancer:40876542",
+"freelancer:40876551",
+"freelancer:40876554",
+"freelancer:40876560",
+"freelancer:40876564",
+"freelancer:40876570",
+"freelancer:40876571",
+"freelancer:40876573",
+"freelancer:40876585",
+"freelancer:40876574",
+"freelancer:40876583",
 "freelancer:40875982",
 "freelancer:40875994",
 "freelancer:40876019",
@@ -7976,37 +7999,14 @@
 "freelancer:40791886",
 "freelancer:40791864",
 "freelancer:40791891",
-"freelancer:40791893",
-"freelancer:40791902",
-"freelancer:40791901",
-"freelancer:40791908",
-"freelancer:40791852",
-"freelancer:40791922",
-"freelancer:40791947",
-"freelancer:40791962",
-"freelancer:40791959",
-"freelancer:40791973",
-"freelancer:40791974",
-"freelancer:40791993",
-"freelancer:40791994",
-"freelancer:40791998",
-"freelancer:40792000",
-"freelancer:40755651",
-"freelancer:40792010",
-"freelancer:40792008",
-"freelancer:40792012",
-"freelancer:40792018",
-"freelancer:40792015",
-"freelancer:40792014",
-"freelancer:40792024",
-"freelancer:40792026"
+"freelancer:40791893"
 ],
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
-"twitter": 1797718400,
-"freelancer": 1797771139,
-"reddit": 1797771139,
+"twitter": 1797788089,
+"freelancer": 1797788186,
+"reddit": 1797788187,
 "fbgroups": 1797771047,
 "fbsearch": 1797748239
 },
@@ -8070,12 +8070,12 @@
 "gemini:2026-12-17": 104.0,
 "gemini:2026-12-18": 125.0,
 "gemini:2026-12-19": 111.0,
-"gemini:2026-12-20": 54.0
+"gemini:2026-12-20": 75.0
 },
 "leads": [],
 "stats": {
-"leads_total": 2,
-"seen_total": 8033,
+"leads_total": 0,
+"seen_total": 8023,
 "pending_proposals": 1
 },
 "pending_proposals": [
@@ -8108,7 +8108,7 @@
 "location": null
 },
 "created": 1797707471,
-"attempts": 4
+"attempts": 5
 }
 ],
 "meta": {}

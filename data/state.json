@@ -1,5 +1,28 @@
 {
 "seen": [
+"freelancer:40876749",
+"freelancer:40876780",
+"freelancer:40876779",
+"freelancer:40876787",
+"freelancer:40876791",
+"freelancer:40876686",
+"freelancer:40876823",
+"freelancer:40876826",
+"freelancer:40876824",
+"freelancer:40873829",
+"freelancer:40876847",
+"freelancer:40876838",
+"freelancer:40876851",
+"freelancer:40876858",
+"freelancer:40876866",
+"freelancer:40876867",
+"freelancer:40876865",
+"freelancer:40876869",
+"freelancer:40876876",
+"freelancer:40876872",
+"freelancer:40876877",
+"freelancer:40876879",
+"freelancer:40876861",
 "freelancer:40876417",
 "freelancer:40876590",
 "freelancer:40876599",
@@ -7976,37 +7999,14 @@
 "facebook:4211596318971155",
 "facebook:1662914535415966",
 "facebook:2909774236057181",
-"facebook:1662179418822811",
-"freelancer:40792057",
-"freelancer:40792061",
-"freelancer:40792062",
-"freelancer:40792070",
-"freelancer:40792073",
-"freelancer:40792083",
-"freelancer:40792097",
-"freelancer:40792100",
-"freelancer:40792111",
-"freelancer:40792133",
-"freelancer:40792135",
-"freelancer:40792140",
-"freelancer:40792143",
-"freelancer:40792147",
-"freelancer:40792205",
-"freelancer:40792212",
-"freelancer:40792220",
-"freelancer:40792225",
-"freelancer:40792230",
-"freelancer:40792239",
-"freelancer:40792242",
-"freelancer:40792243",
-"freelancer:40792247"
+"facebook:1662179418822811"
 ],
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1797788089,
-"freelancer": 1797799640,
-"reddit": 1797799640,
+"freelancer": 1797811548,
+"reddit": 1797811548,
 "fbgroups": 1797799521,
 "fbsearch": 1797799538
 },
@@ -8070,12 +8070,13 @@
 "gemini:2026-12-17": 104.0,
 "gemini:2026-12-18": 125.0,
 "gemini:2026-12-19": 111.0,
-"gemini:2026-12-20": 97.0
+"gemini:2026-12-20": 97.0,
+"gemini:2026-12-21": 21.0
 },
 "leads": [],
 "stats": {
-"leads_total": 0,
-"seen_total": 8041,
+"leads_total": 2,
+"seen_total": 8023,
 "pending_proposals": 1
 },
 "pending_proposals": [
@@ -8108,7 +8109,7 @@
 "location": null
 },
 "created": 1797707471,
-"attempts": 6
+"attempts": 7
 }
 ],
 "meta": {}

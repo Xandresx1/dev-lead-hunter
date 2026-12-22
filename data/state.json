@@ -1,5 +1,38 @@
 {
 "seen": [
+"freelancer:40878398",
+"freelancer:40878396",
+"freelancer:40878395",
+"freelancer:40877282",
+"freelancer:40878390",
+"freelancer:40878381",
+"freelancer:40878347",
+"freelancer:40878345",
+"freelancer:40878334",
+"freelancer:40878328",
+"freelancer:40878329",
+"freelancer:40878306",
+"freelancer:40878301",
+"freelancer:40878279",
+"freelancer:40878263",
+"freelancer:40878402",
+"freelancer:40878404",
+"freelancer:40878405",
+"freelancer:40877479",
+"freelancer:40878413",
+"freelancer:40878414",
+"freelancer:40878425",
+"freelancer:40878435",
+"freelancer:40878447",
+"freelancer:40878448",
+"freelancer:40878454",
+"freelancer:40878451",
+"freelancer:40878458",
+"facebook:1231558352778743",
+"facebook:1212890444770453",
+"facebook:2093944584640411",
+"facebook:1962381251590958",
+"facebook:1747792080351492",
 "freelancer:40877818",
 "freelancer:40877842",
 "freelancer:40877958",
@@ -7966,49 +7999,16 @@
 "facebook:1667855461748490",
 "facebook:1851659099194569",
 "facebook:4213493488781438",
-"facebook:1851657962528016",
-"facebook:1772242053828533",
-"facebook:2911191092582162",
-"facebook:1772218053830933",
-"facebook:1772216767164395",
-"facebook:1772193073833431",
-"facebook:1663897108651042",
-"facebook:4213109138819873",
-"facebook:2910892172612054",
-"facebook:1667865971747439",
-"facebook:1851668975860248",
-"facebook:1667863341747702",
-"facebook:1667862155081154",
-"facebook:2911236949244243",
-"freelancer:40789799",
-"freelancer:40793244",
-"freelancer:40793249",
-"freelancer:40793438",
-"freelancer:40793460",
-"freelancer:40793503",
-"freelancer:40793513",
-"freelancer:40793520",
-"freelancer:40793594",
-"freelancer:40793595",
-"freelancer:40793612",
-"freelancer:40793618",
-"freelancer:40793691",
-"freelancer:40793679",
-"freelancer:40793709",
-"freelancer:40793711",
-"freelancer:40790082",
-"freelancer:40793717",
-"freelancer:40793719",
-"freelancer:40793723"
+"facebook:1851657962528016"
 ],
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1797861469,
-"freelancer": 1797890421,
-"reddit": 1797890421,
+"freelancer": 1797908397,
+"reddit": 1797908398,
 "fbgroups": 1797890264,
-"fbsearch": 1797861465
+"fbsearch": 1797908335
 },
 "counters": {
 "gemini:2026-10-25": 260.0,
@@ -8071,13 +8071,14 @@
 "gemini:2026-12-18": 125.0,
 "gemini:2026-12-19": 111.0,
 "gemini:2026-12-20": 97.0,
-"gemini:2026-12-21": 96.0
+"gemini:2026-12-21": 96.0,
+"gemini:2026-12-22": 11.0
 },
 "leads": [],
 "stats": {
-"leads_total": 4,
-"seen_total": 8055,
-"pending_proposals": 1
+"leads_total": 6,
+"seen_total": 8033,
+"pending_proposals": 2
 },
 "pending_proposals": [
 {
@@ -8109,7 +8110,38 @@
 "location": null
 },
 "created": 1797861620,
-"attempts": 1
+"attempts": 2
+},
+{
+"id": "freelancer:40878328",
+"payload": {
+"id": "freelancer:40878328",
+"source": "freelancer",
+"title": "Desarrollo App Android FlashGo Inteligente",
+"text": "PROYECTO FLASHGO\n\nLinterna inteligente, SOS, control por movimiento y alertas inteligentes\n\n1. OBJETIVO\n\nDesarrollar FlashGo, una aplicación Android moderna, ligera y sencilla que combine una linterna inteligente con funciones de emergencia, iluminación, control por voz, movimiento y alertas de llamadas.\n\nDebe estar disponible en español e inglés desde su lanzamiento.\n\n2. DISEÑO PRINCIPAL\n\n- Fondo oscuro, negro o azul marino.\n- Detalles en azul eléctrico y morado.\n- Botones circulares grandes y modernos.\n- Botón central para encender y apagar la linterna.\n- Accesos rápidos a SOS, intermitencia y luz multicolor.\n- Botón de micrófono para comandos de voz.\n- Acceso a configuración y Premium.\n- Banner publicitario pequeño en la parte inferior.\n\nLa aplicación debe permitir encender automáticamente la linterna al abrirla, con una opción para desactivar esta característica.\n\n3. FUNCIONES GRATUITAS\n\nA. Linterna principal\n\n- Encender y apagar el flash LED.\n- Botón central grande.\n- Encendido rápido.\n- Indicador visual de encendido y apagado.\n- Opción de encendido automático al abrir la aplicación.\n\nB. Activación por movimiento (Shake to Flashlight)\n\nIncorporar una función que permita encender y apagar la linterna agitando el teléfono.\n\nFuncionamiento:\n\n- Agitar el teléfono para encender la linterna.\n- Agitar nuevamente para apagarla.\n- Permitir configurar la sensibilidad del movimiento.\n- Activar o desactivar esta función desde Configuración.\n- Evitar activaciones accidentales mediante un patrón de movimiento configurable.\n\nDebe funcionar dentro de la aplicación y, si Android lo permite, también con la aplicación en segundo plano, respetando las restricciones del sistema y el consumo de batería.\n\nC. Modo SOS\n\n- Señal luminosa con patrón SOS.\n- Activación rápida.\n- Botón para detener la señal.\n- Funcionar sin Internet.\n\nD. Luces intermitentes\n\n- Velocidad lenta.\n- Velocidad media.\n- Velocidad rápida.\n- Modo fiesta.\n- Patrones luminosos adicionales.\n- Control para detener la intermitencia.\n\nE. Pantalla multicolor\nConvertir la pantalla del teléfono en una lámpara:\n\n- Blanco.\n- Cálido.\n- Rojo.\n- Azul.\n- Verde.\n- Morado.\n- Control de brillo.\n- Pantalla completa.\n\nF. Comandos de voz\n\nPermitir controlar FlashGo mediante comandos de voz en español e inglés.\n\nEspañol:\n\n- \"FlashGo, enciende la linterna\".\n- \"FlashGo, apaga la linterna\".\n- \"Activa el modo SOS\".\n- \"Activa las intermitencias\".\n- \"Cambia a luz roja\".\n\nInglés:\n\n- \"FlashGo, turn on the flashlight\".\n- \"FlashGo, turn off the flashlight\".\n- \"Activate SOS mode\".\n- \"Turn on strobe mode\".\n- \"Change to red light\".\n\nInicialmente, el micrófono se activa mediante un botón, sin escucha permanente.\n\n4. FUNCIÓN NOVEDOSA: MODO ENCUÉNTRAME\n\nUna función para ayudar a localizar el teléfono cuando está cerca.\n\n- Activar un sonido.\n- Hacer parpadear la pantalla.\n- Permitir detener la señal.\n- Utilizar las capacidades del teléfono sin necesitar servidores propios.\n\nEl programador debe evaluar las limitaciones para activarlo desde segundo plano.\n\n5. ALERTAS INTELIGENTES DE LLAMADAS\n\nIncorporar una función que permita identificar llamadas de contactos importantes, como mamá, papá, pareja u otros contactos elegidos.\n\nCaracterísticas:\n\n- Permitir seleccionar contactos importantes de la agenda.\n- Identificar cuándo uno de esos contactos está llamando.\n- Reproducir una alerta sonora personalizada.\n- Permitir asignar un sonido diferente a cada contacto.\n- Mostrar un aviso visual con el nombre del contacto cuando sea posible.\n- Permitir activar o desactivar las alertas.\n\nEjemplo:\n\n- Mamá llama: sonido personalizado de mamá.\n- Papá llama: sonido personalizado de papá.\n- Otro contacto importante: sonido diferente.\n\nLa aplicación debe respetar los permisos de contactos y las restricciones de Android para detectar llamadas entrantes. Esta función debe implementarse únicamente con los permisos y mecanismos autorizados por el sistema.\n\n6. PUBLICIDAD\n\nIntegrar Google AdMob:\n\n- Banner pequeño en la parte inferior de la pantalla.\n- No cubrir botones.\n- No interrumpir la linterna.\n- No mostrar anuncios durante el modo SOS.\n- Evitar publicidad invasiva.\n\n7. FLASHGO PREMIUM\n\nPrecio propuesto: USD 1,99, pago único.\n\nBeneficios:\n\n- Eliminar todos los anuncios.\n- Patrones adicionales de intermitencia.\n- Temas exclusivos.\n- Más colores y efectos.\n- Personalización de señales luminosas.\n\nImplementar mediante Google Play Billing, con verificación y restauración de compras.\n\nLa linterna y el SOS esenciales deben seguir siendo gratuitos.\n\n8. IDIOMAS\n\nIdiomas obligatorios:\n\n- Español.\n- Inglés.\n\nLa aplicación debe detectar el idioma del teléfono automáticamente y permitir cambiarlo manualmente.\n\nTraducir todos los menús, botones, funciones, comandos de voz, alertas, configuraciones, mensajes y pantallas Premium.\n\nEl sistema debe permitir incorporar otros idiomas posteriormente.\n\n9. CONFIGURACIÓN\n\nPermitir al usuario:\n\n- Activar o desactivar el encendido automático.\n- Activar o desactivar el control por movimiento.\n- Ajustar la sensibilidad al movimiento.\n- Activar o desactivar comandos de voz.\n- Configurar alertas de llamadas.\n- Elegir sonidos personalizados para contactos.\n- Seleccionar el idioma.\n- Ajustar brillo y velocidad de intermitencia.\n- Administrar FlashGo Premium.\n\n10. REQUISITOS TÉCNICOS\n\n- Android como primera plataforma.\n- Preferiblemente Flutter, con integración nativa Android cuando sea necesaria.\n- Aplicación ligera y de bajo consumo.\n- Funciones básicas sin conexión.\n- Gestión correcta de permisos de cámara, flash, micrófono, sensores y contactos.\n- Integración de Google AdMob.\n- Integración de Google Play Billing.\n- Compatibilidad con distintos teléfonos Android.\n- Pruebas en dispositivos físicos.\n- Respetar las restricciones de Android para sensores, llamadas y ejecución en segundo plano.\n\n11. ENTREGABLES\n\nSolicito:\n\n1. Diseño completo de la aplicación.\n2. Aplicación Android funcional.\n3. Código fuente completo.\n4. Integración de publicidad.\n5. Compra Premium.\n6. Traducción español e inglés.\n7. Pruebas en teléfonos reales.\n8. Archivo AAB para Google Play.\n9. Instrucciones para futuras actualizaciones.\n10. Acceso y propiedad de las cuentas, código y servicios utilizados.\n\n12. RESULTADO FINAL\n\nFlashGo debe reunir en una sola aplicación:\n\n- Linterna con botón central.\n- Encendido y apagado agitando el teléfono.\n- Control por voz.\n- Modo SOS.\n- Luces intermitentes.\n- Pantalla multicolor.\n- Modo Encuéntrame.\n- Alertas personalizadas para llamadas de mamá, papá y otros contactos.\n- Publicidad mediante banner.\n- Compra Premium sin anuncios.\n- Idiomas español e inglés.\n\nLa prioridad es una aplicación moderna, sencilla, rápida, útil y fácil de utilizar para cualquier persona.\nPresupuesto: 30.0-250.0 USD\nSkills: Mobile App Development, App Design, Flutter, Mobile Development, Android App Development",
+"url": "https://www.freelancer.com/projects/android-app-development/Desarrollo-App-Android-FlashGo",
+"author": "",
+"extra": {
+"bids": 84,
+"bid_avg": 174.73809523809524,
+"budget": "Presupuesto: 30.0-250.0 USD",
+"budget_min": 30.0,
+"budget_max": 250.0,
+"currency": "USD",
+"price_type": "fixed",
+"hourly_commitment": null,
+"escrow": false,
+"country": null,
+"lang": "es"
+},
+"language": "?",
+"score": 100,
+"summary": "(Sin IA) Coincidencia por palabras clave: \\bpresupuesto\\b.*\\b(sistema|app|aplicaci",
+"opener": "",
+"location": null
+},
+"created": 1797908397,
+"attempts": 0
 }
 ],
 "meta": {}

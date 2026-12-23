@@ -1,5 +1,39 @@
 {
 "seen": [
+"freelancer:40880997",
+"freelancer:40881089",
+"freelancer:40881106",
+"freelancer:40881118",
+"freelancer:40881123",
+"freelancer:40881137",
+"freelancer:40881138",
+"freelancer:40881130",
+"freelancer:40881154",
+"freelancer:40881158",
+"freelancer:40881164",
+"freelancer:40881167",
+"freelancer:40881170",
+"freelancer:40881175",
+"freelancer:40881168",
+"freelancer:40881179",
+"freelancer:40881176",
+"freelancer:40880134",
+"freelancer:40881191",
+"freelancer:40881155",
+"freelancer:40881201",
+"freelancer:40881193",
+"freelancer:40881203",
+"freelancer:40881205",
+"freelancer:40881216",
+"freelancer:40881215",
+"freelancer:40881213",
+"freelancer:40881207",
+"freelancer:40881218",
+"freelancer:40881220",
+"freelancer:40881221",
+"twitter:2135588480256274824",
+"twitter:2135508111930609694",
+"twitter:2135648231056929084",
 "freelancer:40880474",
 "freelancer:40880141",
 "freelancer:40880849",
@@ -7965,50 +7999,16 @@
 "facebook:1669170834950286",
 "facebook:1773503320369073",
 "facebook:1852979809062498",
-"facebook:1852971792396633",
-"facebook:1852971559063323",
-"facebook:1669126098288093",
-"facebook:1669093831624653",
-"facebook:2912566889111249",
-"facebook:1773407113712027",
-"facebook:1773406180378787",
-"facebook:1773359310383474",
-"facebook:1665199845187435",
-"freelancer:40795263",
-"freelancer:40795393",
-"freelancer:40795426",
-"freelancer:40795437",
-"freelancer:40795018",
-"freelancer:40795469",
-"freelancer:40795471",
-"freelancer:40795470",
-"freelancer:40795451",
-"freelancer:40795479",
-"freelancer:40795484",
-"freelancer:40795483",
-"freelancer:40795465",
-"freelancer:40795496",
-"freelancer:40795490",
-"facebook:1852730722420740",
-"facebook:1852730565754089",
-"facebook:1668934724973897",
-"facebook:1852729842420828",
-"facebook:1852728695754276",
-"facebook:1668930084974361",
-"facebook:1668929874974382",
-"facebook:1668928311641205",
-"facebook:1773245133728225",
-"facebook:1773222480397157",
-"facebook:1773218690397536"
+"facebook:1852971792396633"
 ],
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
-"twitter": 1797994602,
-"freelancer": 1798044921,
-"reddit": 1798044921,
+"twitter": 1798062367,
+"freelancer": 1798062502,
+"reddit": 1798062502,
 "fbgroups": 1798044846,
-"fbsearch": 1798018193
+"fbsearch": 1798062346
 },
 "counters": {
 "gemini:2026-10-25": 260.0,
@@ -8073,13 +8073,13 @@
 "gemini:2026-12-20": 97.0,
 "gemini:2026-12-21": 96.0,
 "gemini:2026-12-22": 92.0,
-"gemini:2026-12-23": 56.0
+"gemini:2026-12-23": 84.0
 },
 "leads": [],
 "stats": {
 "leads_total": 3,
-"seen_total": 8044,
-"pending_proposals": 2
+"seen_total": 8034,
+"pending_proposals": 3
 },
 "pending_proposals": [
 {
@@ -8111,7 +8111,7 @@
 "location": null
 },
 "created": 1797908397,
-"attempts": 1
+"attempts": 2
 },
 {
 "id": "freelancer:40880051",
@@ -8142,6 +8142,37 @@
 "location": "Republica Dominicana"
 },
 "created": 1797994606,
+"attempts": 0
+},
+{
+"id": "freelancer:40880997",
+"payload": {
+"id": "freelancer:40880997",
+"source": "freelancer",
+"title": "Prototipo ERP Windows de Inventario",
+"text": "Quiero desarrollar un prototipo rudimentario, pero funcional y muy rápido, de un software ERP/PDV instalable para Windows. Este proyecto será la base para elegir al profesional con quien avanzaré posteriormente al desarrollo completo del ERP ($2300usd).ya gaste $4000 usd entre 3 freelancers que no estaban a la altura y me hicieron perder dinero. \n\nLa primera etapa se enfocará en Inventario y gestión de productos. El prototipo debe permitir identificar cada producto por nombre y código de barras, con una interfaz muy similar al diseño que ya tengo y ajustada cuidadosamente según mis indicaciones.\n\nNecesito que incluya:\n- Crear, editar y eliminar productos.\n- Control de existencias, costos y precios.\n- Búsqueda de productos y consulta de movimientos de stock.\n- Soporte para código de barras escaneable.\n\nEl sistema debe iniciar aproximadamente en un segundo, responder con fluidez incluso con uso rápido y mostrar el producto en pantalla inmediatamente al escanearlo. Valoraré especialmente una implementación estable, ágil y fiel al diseño proporcionado.\nPresupuesto: 10.0-2300.0 USD\nSkills: C# Programming, User Interface / IA, Software Architecture, ERP, Inventory Management, Software Development",
+"url": "https://www.freelancer.com/projects/software-development/Prototipo-ERP-Windows-Inventario",
+"author": "",
+"extra": {
+"bids": 126,
+"bid_avg": 727.5793650793651,
+"budget": "Presupuesto: 10.0-2300.0 USD",
+"budget_min": 10.0,
+"budget_max": 2300.0,
+"currency": "USD",
+"price_type": "fixed",
+"hourly_commitment": null,
+"escrow": false,
+"country": null,
+"lang": "es"
+},
+"language": "es",
+"score": 90,
+"summary": "Emprendedor busca desarrollador para prototipo ERP/PDV en Windows enfocado en inventario y códigos de barras como primera etapa.",
+"opener": "Hola, vi tu proyecto para el prototipo ERP en Windows. Tengo amplia experiencia en C# y desarrollo de sistemas rápidos para escritorio. ¿Podemos revisar el diseño?",
+"location": null
+},
+"created": 1798062502,
 "attempts": 0
 }
 ],

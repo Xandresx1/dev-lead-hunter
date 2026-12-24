@@ -1,5 +1,30 @@
 {
 "seen": [
+"freelancer:40881374",
+"freelancer:40881438",
+"freelancer:40881616",
+"freelancer:40881634",
+"freelancer:40881639",
+"freelancer:40881646",
+"freelancer:40881659",
+"freelancer:40881695",
+"freelancer:40881717",
+"freelancer:40881706",
+"freelancer:40881750",
+"freelancer:40881734",
+"freelancer:40881752",
+"freelancer:40881763",
+"freelancer:40881767",
+"facebook:1727268619140507",
+"facebook:1911430866550725",
+"facebook:1911430389884106",
+"facebook:1911411486552663",
+"facebook:1911385186555293",
+"facebook:1727197945814241",
+"facebook:1727152329152136",
+"facebook:1727106589156710",
+"facebook:1828622671523804",
+"facebook:1828595168193221",
 "freelancer:40880992",
 "freelancer:40881147",
 "freelancer:40881223",
@@ -7974,40 +7999,15 @@
 "freelancer:40796066",
 "freelancer:40796081",
 "freelancer:40796128",
-"freelancer:40796133",
-"freelancer:40796143",
-"freelancer:40796151",
-"freelancer:40796157",
-"freelancer:40796163",
-"freelancer:40748667",
-"freelancer:40796155",
-"freelancer:40796174",
-"freelancer:40796181",
-"freelancer:40796191",
-"freelancer:40796202",
-"freelancer:40796206",
-"freelancer:40796213",
-"freelancer:40796217",
-"freelancer:40796211",
-"freelancer:40796222",
-"freelancer:40796229",
-"freelancer:40796232",
-"freelancer:40796237",
-"freelancer:40796239",
-"freelancer:40796240",
-"freelancer:40795395",
-"freelancer:40795579",
-"freelancer:40795637",
-"freelancer:40795642",
-"freelancer:40795689"
+"freelancer:40796133"
 ],
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1798062367,
-"freelancer": 1798078454,
-"reddit": 1798078454,
-"fbgroups": 1798078337,
+"freelancer": 1798102772,
+"reddit": 1798102773,
+"fbgroups": 1798102702,
 "fbsearch": 1798062346
 },
 "counters": {
@@ -8050,7 +8050,7 @@
 "gemini:2026-11-28": 94.0,
 "gemini:2026-11-29": 90.0,
 "gemini:2026-11-30": 63.0,
-"brightdata:records:2026-12": 932.0,
+"brightdata:records:2026-12": 944.0,
 "gemini:2026-12-01": 40.0,
 "gemini:2026-12-02": 90.0,
 "gemini:2026-12-03": 44.0,
@@ -8074,46 +8074,15 @@
 "gemini:2026-12-21": 96.0,
 "gemini:2026-12-22": 92.0,
 "gemini:2026-12-23": 84.0,
-"gemini:2026-12-24": 24.0
+"gemini:2026-12-24": 37.0
 },
 "leads": [],
 "stats": {
-"leads_total": 0,
-"seen_total": 8041,
+"leads_total": 2,
+"seen_total": 8025,
 "pending_proposals": 3
 },
 "pending_proposals": [
-{
-"id": "freelancer:40878328",
-"payload": {
-"id": "freelancer:40878328",
-"source": "freelancer",
-"title": "Desarrollo App Android FlashGo Inteligente",
-"text": "PROYECTO FLASHGO\n\nLinterna inteligente, SOS, control por movimiento y alertas inteligentes\n\n1. OBJETIVO\n\nDesarrollar FlashGo, una aplicación Android moderna, ligera y sencilla que combine una linterna inteligente con funciones de emergencia, iluminación, control por voz, movimiento y alertas de llamadas.\n\nDebe estar disponible en español e inglés desde su lanzamiento.\n\n2. DISEÑO PRINCIPAL\n\n- Fondo oscuro, negro o azul marino.\n- Detalles en azul eléctrico y morado.\n- Botones circulares grandes y modernos.\n- Botón central para encender y apagar la linterna.\n- Accesos rápidos a SOS, intermitencia y luz multicolor.\n- Botón de micrófono para comandos de voz.\n- Acceso a configuración y Premium.\n- Banner publicitario pequeño en la parte inferior.\n\nLa aplicación debe permitir encender automáticamente la linterna al abrirla, con una opción para desactivar esta característica.\n\n3. FUNCIONES GRATUITAS\n\nA. Linterna principal\n\n- Encender y apagar el flash LED.\n- Botón central grande.\n- Encendido rápido.\n- Indicador visual de encendido y apagado.\n- Opción de encendido automático al abrir la aplicación.\n\nB. Activación por movimiento (Shake to Flashlight)\n\nIncorporar una función que permita encender y apagar la linterna agitando el teléfono.\n\nFuncionamiento:\n\n- Agitar el teléfono para encender la linterna.\n- Agitar nuevamente para apagarla.\n- Permitir configurar la sensibilidad del movimiento.\n- Activar o desactivar esta función desde Configuración.\n- Evitar activaciones accidentales mediante un patrón de movimiento configurable.\n\nDebe funcionar dentro de la aplicación y, si Android lo permite, también con la aplicación en segundo plano, respetando las restricciones del sistema y el consumo de batería.\n\nC. Modo SOS\n\n- Señal luminosa con patrón SOS.\n- Activación rápida.\n- Botón para detener la señal.\n- Funcionar sin Internet.\n\nD. Luces intermitentes\n\n- Velocidad lenta.\n- Velocidad media.\n- Velocidad rápida.\n- Modo fiesta.\n- Patrones luminosos adicionales.\n- Control para detener la intermitencia.\n\nE. Pantalla multicolor\nConvertir la pantalla del teléfono en una lámpara:\n\n- Blanco.\n- Cálido.\n- Rojo.\n- Azul.\n- Verde.\n- Morado.\n- Control de brillo.\n- Pantalla completa.\n\nF. Comandos de voz\n\nPermitir controlar FlashGo mediante comandos de voz en español e inglés.\n\nEspañol:\n\n- \"FlashGo, enciende la linterna\".\n- \"FlashGo, apaga la linterna\".\n- \"Activa el modo SOS\".\n- \"Activa las intermitencias\".\n- \"Cambia a luz roja\".\n\nInglés:\n\n- \"FlashGo, turn on the flashlight\".\n- \"FlashGo, turn off the flashlight\".\n- \"Activate SOS mode\".\n- \"Turn on strobe mode\".\n- \"Change to red light\".\n\nInicialmente, el micrófono se activa mediante un botón, sin escucha permanente.\n\n4. FUNCIÓN NOVEDOSA: MODO ENCUÉNTRAME\n\nUna función para ayudar a localizar el teléfono cuando está cerca.\n\n- Activar un sonido.\n- Hacer parpadear la pantalla.\n- Permitir detener la señal.\n- Utilizar las capacidades del teléfono sin necesitar servidores propios.\n\nEl programador debe evaluar las limitaciones para activarlo desde segundo plano.\n\n5. ALERTAS INTELIGENTES DE LLAMADAS\n\nIncorporar una función que permita identificar llamadas de contactos importantes, como mamá, papá, pareja u otros contactos elegidos.\n\nCaracterísticas:\n\n- Permitir seleccionar contactos importantes de la agenda.\n- Identificar cuándo uno de esos contactos está llamando.\n- Reproducir una alerta sonora personalizada.\n- Permitir asignar un sonido diferente a cada contacto.\n- Mostrar un aviso visual con el nombre del contacto cuando sea posible.\n- Permitir activar o desactivar las alertas.\n\nEjemplo:\n\n- Mamá llama: sonido personalizado de mamá.\n- Papá llama: sonido personalizado de papá.\n- Otro contacto importante: sonido diferente.\n\nLa aplicación debe respetar los permisos de contactos y las restricciones de Android para detectar llamadas entrantes. Esta función debe implementarse únicamente con los permisos y mecanismos autorizados por el sistema.\n\n6. PUBLICIDAD\n\nIntegrar Google AdMob:\n\n- Banner pequeño en la parte inferior de la pantalla.\n- No cubrir botones.\n- No interrumpir la linterna.\n- No mostrar anuncios durante el modo SOS.\n- Evitar publicidad invasiva.\n\n7. FLASHGO PREMIUM\n\nPrecio propuesto: USD 1,99, pago único.\n\nBeneficios:\n\n- Eliminar todos los anuncios.\n- Patrones adicionales de intermitencia.\n- Temas exclusivos.\n- Más colores y efectos.\n- Personalización de señales luminosas.\n\nImplementar mediante Google Play Billing, con verificación y restauración de compras.\n\nLa linterna y el SOS esenciales deben seguir siendo gratuitos.\n\n8. IDIOMAS\n\nIdiomas obligatorios:\n\n- Español.\n- Inglés.\n\nLa aplicación debe detectar el idioma del teléfono automáticamente y permitir cambiarlo manualmente.\n\nTraducir todos los menús, botones, funciones, comandos de voz, alertas, configuraciones, mensajes y pantallas Premium.\n\nEl sistema debe permitir incorporar otros idiomas posteriormente.\n\n9. CONFIGURACIÓN\n\nPermitir al usuario:\n\n- Activar o desactivar el encendido automático.\n- Activar o desactivar el control por movimiento.\n- Ajustar la sensibilidad al movimiento.\n- Activar o desactivar comandos de voz.\n- Configurar alertas de llamadas.\n- Elegir sonidos personalizados para contactos.\n- Seleccionar el idioma.\n- Ajustar brillo y velocidad de intermitencia.\n- Administrar FlashGo Premium.\n\n10. REQUISITOS TÉCNICOS\n\n- Android como primera plataforma.\n- Preferiblemente Flutter, con integración nativa Android cuando sea necesaria.\n- Aplicación ligera y de bajo consumo.\n- Funciones básicas sin conexión.\n- Gestión correcta de permisos de cámara, flash, micrófono, sensores y contactos.\n- Integración de Google AdMob.\n- Integración de Google Play Billing.\n- Compatibilidad con distintos teléfonos Android.\n- Pruebas en dispositivos físicos.\n- Respetar las restricciones de Android para sensores, llamadas y ejecución en segundo plano.\n\n11. ENTREGABLES\n\nSolicito:\n\n1. Diseño completo de la aplicación.\n2. Aplicación Android funcional.\n3. Código fuente completo.\n4. Integración de publicidad.\n5. Compra Premium.\n6. Traducción español e inglés.\n7. Pruebas en teléfonos reales.\n8. Archivo AAB para Google Play.\n9. Instrucciones para futuras actualizaciones.\n10. Acceso y propiedad de las cuentas, código y servicios utilizados.\n\n12. RESULTADO FINAL\n\nFlashGo debe reunir en una sola aplicación:\n\n- Linterna con botón central.\n- Encendido y apagado agitando el teléfono.\n- Control por voz.\n- Modo SOS.\n- Luces intermitentes.\n- Pantalla multicolor.\n- Modo Encuéntrame.\n- Alertas personalizadas para llamadas de mamá, papá y otros contactos.\n- Publicidad mediante banner.\n- Compra Premium sin anuncios.\n- Idiomas español e inglés.\n\nLa prioridad es una aplicación moderna, sencilla, rápida, útil y fácil de utilizar para cualquier persona.\nPresupuesto: 30.0-250.0 USD\nSkills: Mobile App Development, App Design, Flutter, Mobile Development, Android App Development",
-"url": "https://www.freelancer.com/projects/android-app-development/Desarrollo-App-Android-FlashGo",
-"author": "",
-"extra": {
-"bids": 84,
-"bid_avg": 174.73809523809524,
-"budget": "Presupuesto: 30.0-250.0 USD",
-"budget_min": 30.0,
-"budget_max": 250.0,
-"currency": "USD",
-"price_type": "fixed",
-"hourly_commitment": null,
-"escrow": false,
-"country": null,
-"lang": "es"
-},
-"language": "?",
-"score": 100,
-"summary": "(Sin IA) Coincidencia por palabras clave: \\bpresupuesto\\b.*\\b(sistema|app|aplicaci",
-"opener": "",
-"location": null
-},
-"created": 1797908397,
-"attempts": 3
-},
 {
 "id": "freelancer:40880051",
 "payload": {
@@ -8143,7 +8112,7 @@
 "location": "Republica Dominicana"
 },
 "created": 1797994606,
-"attempts": 0
+"attempts": 1
 },
 {
 "id": "freelancer:40880997",
@@ -8174,6 +8143,37 @@
 "location": null
 },
 "created": 1798062502,
+"attempts": 0
+},
+{
+"id": "freelancer:40881438",
+"payload": {
+"id": "freelancer:40881438",
+"source": "freelancer",
+"title": "CRM Automatizado con Google Sheets",
+"text": "# Desarrollo de CRM automatizado con Google Sheets y Google Apps Script\n\nNecesito desarrollar un CRM sencillo y automatizado utilizando Google Sheets y Google Apps Script, sin depender de servidores externos ni plataformas de automatización de pago.\n\n### Funcionalidades requeridas\n\n- Crear un sistema para registrar automáticamente clientes potenciales (leads).\n- Recibir información desde un formulario web mediante un webhook.\n- Almacenar los registros en Google Sheets.\n- Validar los datos recibidos (nombre, teléfono, correo y mensaje).\n- Detectar registros duplicados mediante teléfono o correo electrónico.\n- Enviar notificaciones automáticas por correo electrónico cuando llegue un nuevo cliente.\n- Implementar un sistema de registros (logs) para controlar errores y operaciones.\n- Implementar reintentos automáticos cuando falle el envío de notificaciones.\n- Proteger el sistema mediante una API Key.\n- Controlar solicitudes simultáneas para evitar registros duplicados.\n- Documentar la instalación y configuración.\n\n### Tecnologías\n\n- Google Sheets\n- Google Apps Script\n- JavaScript\n- REST API / Webhooks\n- HTML para formulario de pruebas\n\n### Entregables\n\n1. Código fuente completo.\n2. Google Sheets configurado como base de datos.\n3. Webhook funcional.\n4. Sistema de notificaciones por correo.\n5. Validación y control de duplicados.\n6. Documentación técnica y guía de instalación.\n7. Pruebas de funcionamiento.\n\nBusco una solución económica, sencilla de mantener y que pueda ampliarse posteriormente.\n\nSe valorará experiencia en Google Apps Script, integración de APIs y automatización de procesos.\nPresupuesto: 30.0-250.0 USD\nSkills: PHP, JavaScript, Software Architecture, CRM, MySQL, Google Sheets",
+"url": "https://www.freelancer.com/projects/google-sheets/CRM-Automatizado-con-Google-Sheets",
+"author": "",
+"extra": {
+"bids": 141,
+"bid_avg": 125.52482269503547,
+"budget": "Presupuesto: 30.0-250.0 USD",
+"budget_min": 30.0,
+"budget_max": 250.0,
+"currency": "USD",
+"price_type": "fixed",
+"hourly_commitment": null,
+"escrow": false,
+"country": null,
+"lang": "es"
+},
+"language": "es",
+"score": 90,
+"summary": "Cliente necesita desarrollar un CRM automatizado con Google Sheets y Google Apps Script.",
+"opener": "Hola, vi tu proyecto para crear el CRM automatizado en Google Sheets y Apps Script. Tengo amplia experiencia integrando webhooks y Apps Script. ¿Podemos conversar?",
+"location": null
+},
+"created": 1798102765,
 "attempts": 0
 }
 ],

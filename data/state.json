@@ -1,5 +1,30 @@
 {
 "seen": [
+"freelancer:40875686",
+"freelancer:40882617",
+"freelancer:40882635",
+"freelancer:40882636",
+"freelancer:40882646",
+"freelancer:40882791",
+"freelancer:40882826",
+"freelancer:40882847",
+"freelancer:40882860",
+"freelancer:40882876",
+"freelancer:40882882",
+"freelancer:40882886",
+"freelancer:40882901",
+"freelancer:40882917",
+"freelancer:40882918",
+"freelancer:40882921",
+"facebook:1829813031404768",
+"facebook:1829793704740034",
+"facebook:1728271122373590",
+"facebook:1728270339040335",
+"facebook:1728169309050438",
+"facebook:1829608881425183",
+"facebook:1829584821427589",
+"facebook:1728091952391507",
+"facebook:4310438319086954",
 "freelancer:40882499",
 "freelancer:40882509",
 "freelancer:40882538",
@@ -7974,41 +7999,16 @@
 "freelancer:40796254",
 "freelancer:40796958",
 "freelancer:40794890",
-"freelancer:40796952",
-"freelancer:40796972",
-"freelancer:40796970",
-"freelancer:40796991",
-"freelancer:40796994",
-"freelancer:40796998",
-"freelancer:40797015",
-"freelancer:40797013",
-"facebook:1854007758959703",
-"facebook:1774428236943248",
-"facebook:1774395240279881",
-"facebook:1774379616948110",
-"facebook:1853935198966959",
-"facebook:1853907128969766",
-"facebook:1670042881529748",
-"facebook:1670039641530072",
-"facebook:1670008794866490",
-"facebook:1669992461534790",
-"facebook:1774239220295483",
-"freelancer:40796055",
-"freelancer:40796060",
-"freelancer:40796612",
-"freelancer:40796634",
-"freelancer:40796640",
-"freelancer:40796391",
-"freelancer:40796642"
+"freelancer:40796952"
 ],
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1798128338,
-"freelancer": 1798162367,
-"reddit": 1798162367,
-"fbgroups": 1798162267,
-"fbsearch": 1798128314
+"freelancer": 1798186196,
+"reddit": 1798186196,
+"fbgroups": 1798186112,
+"fbsearch": 1798186125
 },
 "counters": {
 "gemini:2026-10-25": 260.0,
@@ -8050,7 +8050,7 @@
 "gemini:2026-11-28": 94.0,
 "gemini:2026-11-29": 90.0,
 "gemini:2026-11-30": 63.0,
-"brightdata:records:2026-12": 980.0,
+"brightdata:records:2026-12": 993.0,
 "gemini:2026-12-01": 40.0,
 "gemini:2026-12-02": 90.0,
 "gemini:2026-12-03": 44.0,
@@ -8075,46 +8075,15 @@
 "gemini:2026-12-22": 92.0,
 "gemini:2026-12-23": 84.0,
 "gemini:2026-12-24": 93.0,
-"gemini:2026-12-25": 22.0
+"gemini:2026-12-25": 38.0
 },
 "leads": [],
 "stats": {
-"leads_total": 0,
-"seen_total": 8042,
-"pending_proposals": 3
+"leads_total": 3,
+"seen_total": 8025,
+"pending_proposals": 2
 },
 "pending_proposals": [
-{
-"id": "freelancer:40880051",
-"payload": {
-"id": "freelancer:40880051",
-"source": "freelancer",
-"title": "Sistema Web para Camión Volteo",
-"text": "Necesito un sistema web, que funcione bien en el celular, para un camión volteo que transporta agregados (grava, arena, relleno) en República Dominicana. Lo usará solo el dueño.\n\nDebe incluir:\n\nCotizaciones según ubicación y kilómetros, con combustible al precio del día, peajes, chofer, dieta y ganancia. Con material incluido o solo flete.\nClientes y pedidos, con los viajes pendientes por llevar.\nAgenda de viajes en calendario.\nConduce de entrega en PDF, con firma y sello de la empresa, para enviar por WhatsApp.\nFacturas de las minas digitalizadas (subir foto y registrar los datos).\nGastos del camión y ventas por material.\nAlquiler del camión por kilómetro o por día.\nPosibilidad de agregar más camiones.\n\nNo necesita comprobantes fiscales. Diseño en amarillo, blanco y verde, parecido a la plantilla Loadwise (buildindex.dev).\n\nEn su propuesta indique: precio total, tiempo de entrega, costos mensuales (hosting, mapas u otros) y un sistema similar que haya hecho. Quiero recibir el código fuente y todos los accesos. Comunicación en español.\nPresupuesto: 1500.0-3000.0 USD\nSkills: PHP, Website Design, Graphic Design, Mobile App Development, HTML, Web Development",
-"url": "https://www.freelancer.com/projects/web-development/Sistema-Web-para-Cami-Volteo",
-"author": "",
-"extra": {
-"bids": 75,
-"bid_avg": 1809.4266666666667,
-"budget": "Presupuesto: 1500.0-3000.0 USD",
-"budget_min": 1500.0,
-"budget_max": 3000.0,
-"currency": "USD",
-"price_type": "fixed",
-"hourly_commitment": null,
-"escrow": false,
-"country": null,
-"lang": "es"
-},
-"language": "es",
-"score": 95,
-"summary": "Dueno de negocio de transporte de agregados en Republica Dominicana necesita un sistema web mobile-friendly para cotizaciones, gestion de viajes, facturacion y control de gastos.",
-"opener": "Hola, vi tu proyecto para el sistema web de camiones volteo y tengo experiencia desarrollando soluciones similares de gestion y cotizacion. Me gustaria conversar sobre los detalles y el presupuesto.",
-"location": "Republica Dominicana"
-},
-"created": 1797994606,
-"attempts": 4
-},
 {
 "id": "freelancer:40880997",
 "payload": {
@@ -8144,7 +8113,7 @@
 "location": null
 },
 "created": 1798062502,
-"attempts": 0
+"attempts": 1
 },
 {
 "id": "freelancer:40881438",

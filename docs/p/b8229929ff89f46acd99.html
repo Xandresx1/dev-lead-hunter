@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Australian Racing Data Backfill</title>
+<style>
+:root{--c:#1e88e5;}
+*{box-sizing:border-box}body{margin:0;background:#0f141b;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Inter,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+.src{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:4px 10px}
+h1{color:var(--c);font-size:22px;line-height:1.25;margin:12px 0 6px}
+.meta{color:#94a3b8;font-size:13px;margin-bottom:14px}
+.card{background:#161d27;border:1px solid #243041;border-radius:14px;padding:16px;margin:12px 0}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:#0f141b;border:1px solid #243041;border-radius:12px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:24px;color:var(--c)}.kpi span{font-size:12px;color:#94a3b8}
+.content{font-weight:700;white-space:pre-wrap;word-wrap:break-word}
+.proposal{white-space:pre-wrap;word-wrap:break-word;font-weight:600}
+.muted{color:#94a3b8;font-size:13px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border-radius:12px;border:0;font-weight:700;font-size:16px;cursor:pointer;background:var(--c);color:#fff;margin-top:10px}
+.btn.alt{background:#243041;color:#e6edf3}
+.btn:active{transform:scale(.99)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#22c55e;color:#06130a;font-weight:700;padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.toast.show{opacity:1}
+a{color:var(--c)}
+</style></head><body><div class="wrap">
+<span class="src">🔵 Freelancer &middot; Lead 90/100</span>
+<h1>Australian Racing Data Backfill</h1>
+<div class="meta">Cliente busca un ingeniero en Python y web scraping para extraer datos faltantes de carreras de caballos en Australia y actualizar una base de datos SQLite. &middot; 📍 Australia</div>
+<div class="card"><h2>Mensaje sugerido para abrir</h2><div class="proposal">Hi, I have solid experience with Python and advanced web scraping, including bypassing anti-bot protections. I can handle this backfill efficiently for your SQLite database.</div><button class="btn" onclick="copyOpener()">📋 Copiar mensaje</button></div>
+<div class="card"><h2>Publicación original</h2><div class="content">Australian Racing Data Backfill
+Job Title
+Backfill Missing Form Fields (2022–2026 Australian Horse Racing) into Existing SQLite Database
+Project Brief 
+I have an existing SQLite database of Australian thoroughbred racing (2022–2026, Metro and Provincial tracks) that is missing runner-level form details for a set of historical races.
+I need an experienced Python / web-scraping engineer to source and deliver the missing runner-level form details for these races so I can merge them into my database.
+1. Attached Files
+•	missing_mp_races.csv — the full list of target Metro (M) and Provincial (P) races needing data (race_key, meeting_date, track, state, location, race_number).
+•	sample_10_races.csv — 10 races from 2022–2024 to use for your proof-of-work sample.
+•	runs_schema_sample.csv — 5 sample rows showing the exact column headers and formatting I need.
+2. Required Output Fields (Per Runner)
+For every runner in the target Metro (M) and Provincial (P) races from 2022–2026:
+•	meeting_date (YYYY-MM-DD)
+•	track
+•	state
+•	race_number
+•	horse (horse name)
+•	tab_no (saddlecloth number, if available)
+•	position (finishing position, e.g. 1, 2, 3, SCR, FF)
+•	barrier
+•	weight (in kg)
+•	jockey
+•	trainer
+•	margin (beaten margin in lengths)
+•	sp (starting price / tote or fixed, clearly labelled)
+3. Important Technical Note
+Please do not bid unless you have a working method to bypass anti-bot protections or an alternative data source. Generic headless Playwright/Puppeteer scrapers are currently blocked on:
+•	Racenet (AWS WAF 202 JS challenge)
+•	Racing.com (CloudFront / S3 403)
+•	Racing NSW FreeFields (historical results older than ~30 days return &quot;not currently available&quot;)
+You are free to use any reliable legal source or API (e.g., Racing Australia, aggregators, or licensed historical feeds) as long as the data accurately matches the Australian Metro/Provincial meetings.
+4. Mandatory Proof-of-Work Before Awarding Full Job
+In your proposal, please confirm you can deliver a 10-race test sample (CSV) from 2022–2023 (from the attached sample_10_races.csv) containing all required fields above—this confirms your source/method covers older historical archives, not just the past 30 days.
+5. Deliverable Format &amp; Milestones
+•	Format: Clean UTF-8 CSV (or an updated SQLite table) with one row per runner, matching the column headers and formatting in runs_schema_sample.csv.
+•	Milestones (paid on verified delivery against missing_mp_races.csv and runs_schema_sample.csv):
+1.	Milestone 1 — US$65 (25%): Full 2022 Metro &amp; Provincial backfill (awarded only after passing the unpaid 10-race 2022–2023 proof sample).
+2.	Milestone 2 — US$80 (31%): Full 2023 Metro &amp; Provincial backfill.
+3.	Milestone 3 — US$115 (44%): Full 2024–2026 Metro &amp; Provincial backfill (final delivery covering all remaining races in missing_mp_races.csv, including any formatting fixes).
+•	Budget US$260
+Presupuesto: 250.0-750.0 AUD
+Skills: Python, Web Scraping, MySQL, Data Mining, SQLite, Data Extraction</div>
+<a class="btn alt" href="https://www.freelancer.com/projects/sqlite/Australian-Racing-Data-Backfill" target="_blank" rel="noopener">Abrir publicación en Freelancer</a></div>
+<div class="muted">Generado 2026-12-30 13:12 &middot; Dev Lead Hunter</div>
+<div class="toast" id="toast">Copiado</div>
+<textarea id="clip" style="position:fixed;left:-9999px;top:0"></textarea>
+<script>
+const DATA={"proposal": "", "opener": "Hi, I have solid experience with Python and advanced web scraping, including bypassing anti-bot protections. I can handle this backfill efficiently for your SQLite database.", "question": ""};
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),1600);}
+async function copyText(t,label){try{await navigator.clipboard.writeText(t);toast(label||'Copiado');}catch(e){const ta=document.getElementById('clip');ta.value=t;ta.select();document.execCommand('copy');toast(label||'Copiado');}}
+function copyProposal(){copyText(DATA.proposal,'Propuesta copiada');}
+function copyOpener(){copyText(DATA.opener,'Mensaje copiado');}
+function copyAll(){copyText(DATA.proposal+"\n\n"+(DATA.question?('Pregunta: '+DATA.question):''),'Todo copiado');}
+</script></div></body></html>

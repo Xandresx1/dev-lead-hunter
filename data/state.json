@@ -1,5 +1,35 @@
 {
 "seen": [
+"freelancer:40888451",
+"freelancer:40888479",
+"freelancer:40888941",
+"freelancer:40888972",
+"freelancer:40888976",
+"freelancer:40888986",
+"freelancer:40888985",
+"freelancer:40889002",
+"freelancer:40889005",
+"freelancer:40889010",
+"freelancer:40889015",
+"freelancer:40888999",
+"freelancer:40889037",
+"freelancer:40889047",
+"freelancer:40889050",
+"freelancer:40889055",
+"freelancer:40889062",
+"freelancer:40889056",
+"freelancer:40889079",
+"freelancer:40889061",
+"freelancer:40889117",
+"freelancer:40889138",
+"freelancer:40889136",
+"freelancer:40889142",
+"freelancer:40889141",
+"freelancer:40889148",
+"freelancer:40889147",
+"freelancer:40889149",
+"freelancer:40889152",
+"freelancer:40889156",
 "freelancer:40888446",
 "freelancer:40888796",
 "freelancer:40888784",
@@ -7969,44 +7999,14 @@
 "freelancer:40803484",
 "freelancer:40803489",
 "freelancer:40803500",
-"freelancer:40803509",
-"freelancer:40803504",
-"freelancer:40803526",
-"freelancer:40803542",
-"freelancer:40803551",
-"freelancer:40803554",
-"freelancer:40803569",
-"freelancer:40803577",
-"freelancer:40803583",
-"freelancer:40803587",
-"freelancer:40803592",
-"freelancer:40803594",
-"freelancer:40803604",
-"freelancer:40803600",
-"freelancer:40803602",
-"freelancer:40803603",
-"freelancer:40803609",
-"freelancer:40803608",
-"freelancer:40803611",
-"freelancer:40803618",
-"freelancer:40803619",
-"freelancer:40803623",
-"freelancer:40803625",
-"freelancer:40803626",
-"freelancer:40803581",
-"freelancer:40803632",
-"freelancer:40803637",
-"facebook:1857914191902393",
-"facebook:1857913461902466",
-"facebook:1674090174458352",
-"facebook:1674083367792366"
+"freelancer:40803509"
 ],
 "runs": {
 "facebook": 1793013059,
 "linkedin": 1792900970,
 "twitter": 1798576270,
-"freelancer": 1798576386,
-"reddit": 1798576386,
+"freelancer": 1798594553,
+"reddit": 1798594554,
 "fbgroups": 1798576232,
 "fbsearch": 1798576251
 },
@@ -8079,13 +8079,14 @@
 "gemini:2026-12-26": 101.0,
 "gemini:2026-12-27": 113.0,
 "gemini:2026-12-28": 88.0,
-"gemini:2026-12-29": 76.0
+"gemini:2026-12-29": 76.0,
+"gemini:2026-12-30": 29.0
 },
 "leads": [],
 "stats": {
-"leads_total": 9,
-"seen_total": 8056,
-"pending_proposals": 2
+"leads_total": 3,
+"seen_total": 8030,
+"pending_proposals": 3
 },
 "pending_proposals": [
 {
@@ -8117,7 +8118,7 @@
 "location": null
 },
 "created": 1798494318,
-"attempts": 3
+"attempts": 4
 },
 {
 "id": "freelancer:40888110",
@@ -8148,6 +8149,37 @@
 "location": null
 },
 "created": 1798548145,
+"attempts": 0
+},
+{
+"id": "freelancer:40889055",
+"payload": {
+"id": "freelancer:40889055",
+"source": "freelancer",
+"title": "Validación estadística de los criterios de aprobación de proveedores",
+"text": "Objetivo del proyecto:\nDeterminar, con evidencia estadística, si los umbrales y reglas de decisión actuales de nuestra matriz de homologación de proveedores son consistentes y defendibles, o si deben ajustarse.\nDescripción del proyecto:\nBuscamos un especialista en Análisis de Datos / Estadística Aplicada para validar —o refutar— los criterios de aprobación, condicionalidad y rechazo que hoy usamos para homologar proveedores.\nContexto:\nContamos con una matriz que clasifica a los proveedores en Aprobado / Aprobado Condicional / Rechazado, pero los umbrales actuales no tienen sustento estadístico y generan inconsistencias \nCriterio actual a validar:\nAPROBADO: Puntaje global ≥ 70 Y cada uno de los 7 módulos ≥ 70.\nAPROBADO CONDICIONAL: Puntaje global entre 60 y 69 o algunos de los 7 módulos entre 50 y 69.\nRECHAZADO: Puntaje global < 60 o algunos de los 7 módulos < 50.\nCada módulo está compuesto por ítems puntuados en escala discreta (100 - 75 - 50 - 25 - 0), todos con la misma ponderación. Los auditores son internos y calibrados anualmente.\nDisponemos de la base de datos de 400 auditorías ya realizadas para alimentar el análisis.\nEntregables obligatorios:\nInforme de validación estadística: Documento que demuestre, con datos, si los umbrales actuales (70/60/50) y las reglas \"Y ADEMÁS\" por módulo son consistentes o generan clasificaciones arbitrarias.\nPropuesta de ajuste: Nuevos umbrales o reglas de decisión respaldados por evidencia estadística (percentiles, desvíos estándar, distribuciones, etc.).\nPlantilla operativa en Excel: Herramienta editable donde se ingresen los puntajes de los 7 módulos y el sistema arroje automáticamente la clasificación bajo las reglas validadas o ajustadas.\n\nProceso y participación del cliente:\nEl cliente va a participar activamente y dar observaciones en cada entrega.\nNo se acepta una propuesta única, cerrada o de una sola ronda. El precio debe incluir las necesarias con ajustes basados en el feedback del cliente.\nCondiciones comerciales (excluyente):\nEl precio ofertado en la propuesta inicial es el único que se respetará. No se aceptarán incrementos, \"adicionales\" ni renegociaciones posteriores bajo ningún concepto.\nLa oferta debe ser un precio cerrado y total por todo el paquete de análisis, documentación y rondas de revisión.\nNo se considerarán ofertas que intenten cobrar el análisis estadístico, la plantilla Excel o las rondas de revisión como adicionales.\nPresupuesto: 30.0-250.0 USD\nSkills: Statistical Analysis, Data Analytics, Data Analysis",
+"url": "https://www.freelancer.com/projects/data-analysis/Validaci-estad-stica-los-criterios",
+"author": "",
+"extra": {
+"bids": 39,
+"bid_avg": 109.17948717948718,
+"budget": "Presupuesto: 30.0-250.0 USD",
+"budget_min": 30.0,
+"budget_max": 250.0,
+"currency": "USD",
+"price_type": "fixed",
+"hourly_commitment": null,
+"escrow": false,
+"country": null,
+"lang": "es"
+},
+"language": "es",
+"score": 90,
+"summary": "Empresa busca especialista en análisis de datos o estadística para validar estadísticamente su matriz de homologación de proveedores utilizando 400 auditorías previas.",
+"opener": "Hola, vi tu proyecto de validación estadística para la matriz de homologación de proveedores y tengo experiencia en análisis de datos. ¿Podemos conversar sobre los detalles de la base de datos?",
+"location": null
+},
+"created": 1798594485,
 "attempts": 0
 }
 ],
